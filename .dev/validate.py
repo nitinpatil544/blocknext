@@ -11,6 +11,7 @@ Runs the checks that cannot be done without PHP or a browser:
   6. Style variations use identical slugs to the parent theme.json
   7. No literal colour outside settings.color (presets only)
   8. WCAG 2.1 AA contrast in every style variation
+  9. theme.json's own preset references resolve
 
 Usage:  python3 .dev/validate.py      (run from the theme root)
 Exit:   0 = clean, 1 = problems found
@@ -351,6 +352,57 @@ for path in ["theme.json"] + variation_files:
     report(not errs, f"{path:<22}{detail if errs else ''}", "" if errs else "")
     if not errs:
         print(f"        {detail}")
+
+
+# --------------------------------------------------------------------------
+# 9. Preset references inside theme.json itself
+# --------------------------------------------------------------------------
+# Check 5 reads patterns and templates. theme.json refers to its own presets
+# too, and a slug that does not exist there fails silently: the CSS variable
+# resolves to nothing and the property is simply dropped, so a card loses its
+# border and nothing anywhere reports it.
+section("Preset references inside theme.json")
+
+REF = re.compile(r"var:preset\|([a-z-]+)\|([A-Za-z0-9-]+)")
+CUSTOM_REF = re.compile(r"var:custom\|([A-Za-z0-9|-]+)")
+
+defined = {
+    "color": {c["slug"] for c in tj["settings"]["color"]["palette"]},
+    "gradient": {g["slug"] for g in tj["settings"]["color"]["gradients"]},
+    "font-size": {f["slug"] for f in tj["settings"]["typography"]["fontSizes"]},
+    "font-family": {f["slug"] for f in tj["settings"]["typography"]["fontFamilies"]},
+    "spacing": {s["slug"] for s in tj["settings"]["spacing"].get("spacingSizes", [])},
+    "shadow": {s["slug"] for s in tj["settings"].get("shadow", {}).get("presets", [])},
+}
+
+
+def custom_paths(node, prefix=""):
+    """Every var:custom path theme.json defines, e.g. radius|large."""
+    out = set()
+    if isinstance(node, dict):
+        for key, value in node.items():
+            # theme.json camelCase maps to kebab-case in the CSS variable
+            kebab = re.sub(r"(?<!^)(?=[A-Z])", "-", key).lower()
+            path = f"{prefix}|{kebab}" if prefix else kebab
+            out.add(path)
+            out |= custom_paths(value, path)
+    return out
+
+
+defined_custom = custom_paths(tj["settings"].get("custom", {}))
+
+for path in ["theme.json"] + variation_files:
+    raw = open(path, encoding="utf-8").read()
+    errs = []
+    for kind, slug in set(REF.findall(raw)):
+        if kind not in defined:
+            errs.append(f'unknown preset type "{kind}"')
+        elif slug not in defined[kind]:
+            errs.append(f'{kind} "{slug}" is not defined')
+    for ref in set(CUSTOM_REF.findall(raw)):
+        if ref not in defined_custom:
+            errs.append(f'custom "{ref}" is not defined')
+    report(not errs, path, "; ".join(sorted(set(errs))))
 
 
 # --------------------------------------------------------------------------

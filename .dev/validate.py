@@ -9,6 +9,8 @@ Runs the checks that cannot be done without PHP or a browser:
   4. style.css header completeness and trademark rule
   5. Every preset reference resolves against theme.json
   6. Style variations use identical slugs to the parent theme.json
+  7. No literal colour outside settings.color (presets only)
+  8. WCAG 2.1 AA contrast in every style variation
 
 Usage:  python3 .dev/validate.py      (run from the theme root)
 Exit:   0 = clean, 1 = problems found
@@ -229,6 +231,126 @@ for path in variation_files:
         errs.append("gradient slugs differ from theme.json")
 
     report(not errs, path, "; ".join(errs))
+
+
+# --------------------------------------------------------------------------
+# 7. Raw colours outside the palette
+# --------------------------------------------------------------------------
+# The design system lives in theme.json. A literal colour is legitimate only
+# where a preset is DEFINED (settings.color.palette / gradients). Anywhere
+# else it is a value that will not follow the style variations.
+section("Raw colours outside the palette")
+
+HEX = re.compile(r"^#[0-9a-fA-F]{3,8}$")
+
+
+def literal_colours(node, path, found):
+    if isinstance(node, dict):
+        for key, value in node.items():
+            literal_colours(value, path + [str(key)], found)
+    elif isinstance(node, list):
+        for index, value in enumerate(node):
+            literal_colours(value, path + [str(index)], found)
+    elif isinstance(node, str) and HEX.match(node.strip()):
+        found.append("/".join(path))
+
+
+for path in ["theme.json"] + variation_files:
+    data = json.load(open(path, encoding="utf-8"))
+    found = []
+    literal_colours(data, [], found)
+    stray = [f for f in found if not f.startswith("settings/color/")]
+    report(not stray, path, "; ".join(stray[:4]) + ("; ..." if len(stray) > 4 else ""))
+
+
+# --------------------------------------------------------------------------
+# 8. Contrast in every style variation
+# --------------------------------------------------------------------------
+# WCAG 2.1: 4.5:1 for body text, 3:1 for the boundary of a control. Palettes
+# are measured, never eyeballed -- a variation that reads well on one screen
+# can still fail here.
+section("Contrast (WCAG 2.1 AA)")
+
+# foreground slug, background slug, what it is, minimum ratio
+COLOUR_PAIRS = [
+    ("contrast", "base", "body text", 4.5),
+    ("contrast", "base-alt", "text on alt surface", 4.5),
+    ("contrast", "surface", "text on surface", 4.5),
+    ("contrast-soft", "base", "muted text", 4.5),
+    ("primary", "base", "link", 4.5),
+    ("base", "primary", "button label", 4.5),
+    ("base", "primary-dark", "button label on hover", 4.5),
+    ("base", "contrast", "text on inverted band", 4.5),
+    ("primary", "base-alt", "link on alt surface", 4.5),
+    ("danger", "base", "error text", 4.5),
+]
+
+# text colour slug, gradient slug, what it is
+GRADIENT_PAIRS = [
+    ("base", "contrast-deep", "text on deep band"),
+    ("contrast", "surface-soft", "text on soft surface"),
+]
+
+
+def _channel(value):
+    value /= 255
+    return value / 12.92 if value <= 0.04045 else ((value + 0.055) / 1.055) ** 2.4
+
+
+def luminance(hex_colour):
+    h = hex_colour.lstrip("#")
+    if len(h) == 3:
+        h = "".join(c * 2 for c in h)
+    r, g, b = (int(h[i:i + 2], 16) for i in (0, 2, 4))
+    return 0.2126 * _channel(r) + 0.7152 * _channel(g) + 0.0722 * _channel(b)
+
+
+def contrast(a, b):
+    la, lb = luminance(a), luminance(b)
+    return (max(la, lb) + 0.05) / (min(la, lb) + 0.05)
+
+
+def resolved(path):
+    """Palette and gradients a variation actually renders with."""
+    palette = {c["slug"]: c["color"] for c in tj["settings"]["color"]["palette"]}
+    gradients = {g["slug"]: g["gradient"] for g in tj["settings"]["color"]["gradients"]}
+    if path != "theme.json":
+        data = json.load(open(path, encoding="utf-8"))
+        colour = data.get("settings", {}).get("color", {})
+        palette.update({c["slug"]: c["color"] for c in colour.get("palette", [])})
+        gradients.update({g["slug"]: g["gradient"] for g in colour.get("gradients", [])})
+    return palette, gradients
+
+
+for path in ["theme.json"] + variation_files:
+    palette, gradients = resolved(path)
+    errs = []
+    worst = ("", 99.0)
+
+    for fg, bg, label, minimum in COLOUR_PAIRS:
+        if fg not in palette or bg not in palette:
+            continue
+        ratio = contrast(palette[fg], palette[bg])
+        if ratio < minimum:
+            errs.append(f"{label} {ratio:.2f}:1 (needs {minimum})")
+        if ratio < worst[1]:
+            worst = (label, ratio)
+
+    # a gradient is only as safe as its weakest stop
+    for fg, slug, label in GRADIENT_PAIRS:
+        if fg not in palette or slug not in gradients:
+            continue
+        for stop in re.findall(r"#[0-9a-fA-F]{3,8}", gradients[slug]):
+            ratio = contrast(palette[fg], stop)
+            if ratio < 4.5:
+                errs.append(f"{label} {ratio:.2f}:1 at {stop}")
+            if ratio < worst[1]:
+                worst = (label, ratio)
+
+    detail = "; ".join(errs) if errs else f"tightest: {worst[0]} {worst[1]:.2f}:1"
+    report(not errs, f"{path:<22}{detail if errs else ''}", "" if errs else "")
+    if not errs:
+        print(f"        {detail}")
 
 
 # --------------------------------------------------------------------------

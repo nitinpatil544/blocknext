@@ -7,7 +7,7 @@ BlockNext ships a complete design system in `theme.json` — every colour, font 
 - **Requires WordPress:** 6.7 or later
 - **Requires PHP:** 7.4 or later
 - **Tested up to:** WordPress 6.8
-- **Version:** 1.0.4
+- **Version:** 1.1.0
 - **Licence:** GPL-2.0-or-later
 
 ## Installation
@@ -36,7 +36,7 @@ Download a release ZIP and install it through Appearance → Themes → Add New 
 | `templates/` | Block templates — front page, index, single, archive, search, 404, and page variants |
 | `parts/` | Header and footer template parts |
 | `patterns/` | Block patterns, registered under the `blocknext/` namespace |
-| `styles/` | Style variations: Forest, Midnight, Neon and Sand |
+| `styles/` | Style variations: Atlas, Forest, Midnight, Neon, Press, Sand and Signal |
 | `inc/` | PHP includes loaded by `functions.php` |
 | `assets/` | Fonts and images bundled with the theme |
 | `languages/` | Translation files |
@@ -51,7 +51,9 @@ Custom blocks live in **BlockNext Toolkit**, a separate plugin. The theme is ful
 
 Patterns are cached by WordPress per theme version. After adding or renaming a pattern, bump the `Version` field in `style.css`, or the new pattern will not appear in the inserter.
 
-Every pattern should be checked against all four style variations before it is considered finished.
+Every pattern should be checked against all style variations before it is considered finished.
+
+Run `python3 .dev/validate.py` from the theme root before committing. It checks block markup, preset references, variation parity, literal colours and WCAG contrast, and exits non-zero on any failure.
 
 `.distignore` controls what is excluded from the distributable ZIP. It has no effect on Git — that is what `.gitignore` is for.
 

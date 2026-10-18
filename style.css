@@ -6,7 +6,7 @@ Description: A modern Full Site Editing block theme for content, commerce and co
 Requires at least: 6.7
 Tested up to: 6.8
 Requires PHP: 7.4
-Version: 1.0.4
+Version: 1.1.0
 License: GNU General Public License v2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 Text Domain: blocknext
@@ -42,12 +42,12 @@ BlockNext is distributed under the terms of the GNU GPL v2 or later.
 	display: block;
 	font-size: var(--wp--preset--font-size--small);
 	font-weight: 600;
-	left: 8px;
+	inset-block-start: 8px;
+	inset-inline-start: 8px;
 	line-height: normal;
 	padding: 16px 24px;
 	position: fixed;
 	text-decoration: none;
-	top: 8px;
 	z-index: 100000;
 }
 
@@ -340,7 +340,8 @@ BlockNext is distributed under the terms of the GNU GPL v2 or later.
 	color: var(--wp--preset--color--base);
 	font-size: var(--wp--preset--font-size--x-small);
 	font-weight: 600;
-	left: auto;
+	inset-block-start: auto;
+	inset-inline-start: auto;
 	letter-spacing: 0.04em;
 	line-height: 1;
 	margin: 0;
@@ -348,7 +349,6 @@ BlockNext is distributed under the terms of the GNU GPL v2 or later.
 	min-width: 0;
 	padding: 0.5em 0.9em;
 	text-transform: uppercase;
-	top: auto;
 }
 
 /* --------------------------------------------------------------------------
@@ -381,4 +381,32 @@ BlockNext is distributed under the terms of the GNU GPL v2 or later.
 
 .blocknext-media-frame {
 	aspect-ratio: 4 / 3;
+}
+
+/* --------------------------------------------------------------------------
+ * Modern niceties.
+ *
+ * Every declaration below is additive: a browser that does not know the
+ * property ignores the line and the page is unchanged. Nothing here is
+ * required for the layout to work, which is why no fallback is needed.
+ * ----------------------------------------------------------------------- */
+
+:root {
+	/* Native checkboxes, radios and progress bars follow the active palette
+	 * instead of the browser's blue. */
+	accent-color: var(--wp--preset--color--primary);
+
+	/* Reserve the scrollbar track so a short page and a long page do not
+	 * shift horizontally relative to each other. */
+	scrollbar-gutter: stable;
+}
+
+/* Headings read better when the last line is not a single orphaned word.
+ * :where() keeps specificity at zero so any block style still wins. */
+:where(h1, h2, h3, h4, h5, h6, .wp-block-heading, .wp-block-post-title) {
+	text-wrap: balance;
+}
+
+:where(p, li, figcaption, .wp-block-post-excerpt__excerpt) {
+	text-wrap: pretty;
 }

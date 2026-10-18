@@ -1,0 +1,36 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Sand",
+	"settings": {
+		"color": {
+			"palette": [
+				{ "slug": "base", "color": "#FAF7F2", "name": "Base" },
+				{ "slug": "base-alt", "color": "#F2ECE2", "name": "Base alt" },
+				{ "slug": "surface", "color": "#EFE4D4", "name": "Surface" },
+				{ "slug": "contrast", "color": "#1F1B16", "name": "Contrast" },
+				{ "slug": "contrast-soft", "color": "#6B5F52", "name": "Contrast soft" },
+				{ "slug": "outline", "color": "#E2D8C8", "name": "Outline" },
+				{ "slug": "primary", "color": "#8E4C29", "name": "Primary" },
+				{ "slug": "primary-dark", "color": "#6F3A1F", "name": "Primary dark" },
+				{ "slug": "secondary", "color": "#7A8B5A", "name": "Secondary" },
+				{ "slug": "accent", "color": "#D9A441", "name": "Accent" },
+				{ "slug": "danger", "color": "#B02328", "name": "Danger" }
+			],
+			"gradients": [
+				{ "slug": "primary-fade", "name": "Primary fade", "gradient": "linear-gradient(135deg, #8E4C29 0%, #7A8B5A 100%)" },
+				{ "slug": "sunrise", "name": "Sunrise", "gradient": "linear-gradient(120deg, #D9A441 0%, #B02328 100%)" },
+				{ "slug": "surface-soft", "name": "Surface soft", "gradient": "linear-gradient(180deg, #EFE4D4 0%, #FAF7F2 100%)" },
+				{ "slug": "contrast-deep", "name": "Contrast deep", "gradient": "linear-gradient(135deg, #1F1B16 0%, #6B5F52 100%)" }
+			]
+		}
+	},
+	"styles": {
+		"elements": {
+			"button": {
+				"color": { "background": "#8E4C29", "text": "#FAF7F2" },
+				":hover": { "color": { "background": "#6F3A1F", "text": "#FAF7F2" } }
+			}
+		}
+	}
+}

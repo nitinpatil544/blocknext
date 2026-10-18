@@ -1,0 +1,372 @@
+/*
+Theme Name: BlockNext
+Author: Nitin Patil
+Author URI: https://github.com/nitinpatil544
+Description: A modern Full Site Editing block theme for content, commerce and community. Ships a complete design system in theme.json, fluid typography, multiple style variations, and swappable header and footer parts. Built for WooCommerce, BuddyPress and page builders.
+Requires at least: 6.7
+Tested up to: 6.8
+Requires PHP: 7.4
+Version: 1.0.3
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: blocknext
+Tags: full-site-editing, block-patterns, style-variations, blog, e-commerce, portfolio, one-column, two-columns, wide-blocks, custom-colors, custom-logo, custom-menu, editor-style, featured-images, rtl-language-support, translation-ready, threaded-comments
+
+BlockNext is distributed under the terms of the GNU GPL v2 or later.
+*/
+
+/*
+ * Nearly all styling lives in theme.json.
+ * This file holds only what the block system cannot express:
+ * focus visibility, reduced-motion safety and the skip link.
+ */
+
+:root {
+	--blocknext-transition: 200ms cubic-bezier(0.4, 0, 0.2, 1);
+	--blocknext-chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5 6 6.5l5-5' fill='none' stroke='%23000' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+}
+
+/* Visible focus for keyboard users. Never remove this. */
+:where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+	outline: 3px solid var(--wp--preset--color--primary);
+	outline-offset: 3px;
+	border-radius: var(--wp--custom--radius--small);
+}
+
+/* Skip link */
+.skip-link.screen-reader-text {
+	background-color: var(--wp--preset--color--base);
+	border-radius: var(--wp--custom--radius--small);
+	box-shadow: var(--wp--preset--shadow--medium);
+	color: var(--wp--preset--color--contrast);
+	display: block;
+	font-size: var(--wp--preset--font-size--small);
+	font-weight: 600;
+	left: 8px;
+	line-height: normal;
+	padding: 16px 24px;
+	position: fixed;
+	text-decoration: none;
+	top: 8px;
+	z-index: 100000;
+}
+
+/*
+ * Post meta separators.
+ *
+ * Drawn with a pseudo-element rather than typed as a character. A literal
+ * separator is read aloud by screen readers ("middle dot"), and it only renders
+ * if the active font happens to contain that glyph. This has neither problem
+ * and scales with the surrounding font size.
+ */
+.blocknext-post-meta > * + *::before {
+	background-color: currentColor;
+	border-radius: 50%;
+	content: "";
+	display: inline-block;
+	height: 0.25em;
+	margin-inline-end: 0.6em;
+	opacity: 0.5;
+	vertical-align: 0.15em;
+	width: 0.25em;
+}
+
+/* Smooth interactions, disabled when the user asks for less motion. */
+@media (prefers-reduced-motion: no-preference) {
+	html {
+		scroll-behavior: smooth;
+	}
+
+	.wp-block-button__link,
+	.wp-block-post-title a,
+	.wp-block-navigation a {
+		transition: color var(--blocknext-transition), background-color var(--blocknext-transition), transform var(--blocknext-transition), box-shadow var(--blocknext-transition);
+	}
+
+	.wp-block-button__link:hover {
+		transform: translateY(-2px);
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	*,
+	*::before,
+	*::after {
+		animation-duration: 0.01ms !important;
+		animation-iteration-count: 1 !important;
+		transition-duration: 0.01ms !important;
+		scroll-behavior: auto !important;
+	}
+}
+
+/*
+ * Post meta separators are drawn, not typed — see above. The rule below keeps
+ * the separator out of the first item, and hides it entirely when only one
+ * meta item is present.
+ */
+.blocknext-post-meta:has(> :only-child) > *::before {
+	content: none;
+}
+
+/* ==========================================================================
+ * WooCommerce
+ *
+ * WooCommerce renders some controls with its own PHP and CSS, so theme.json
+ * never sees them: native selects, the quantity spinner, the sale badge and
+ * the product card wrapper. Those are corrected here.
+ *
+ * Everything else — product titles, prices, metadata, the cart and checkout
+ * order summaries — is handled by theme.json under styles.blocks, which is
+ * where it belongs.
+ *
+ * Every value below is a preset, so all of it follows the style variations.
+ * ========================================================================== */
+
+/* --------------------------------------------------------------------------
+ * Native selects and the classic quantity input.
+ *
+ * These shipped as raw browser controls: Arial, square corners, a #767676
+ * border, and a 21px-tall sorting dropdown — under the 24px minimum target
+ * size in WCAG 2.2. They sat directly beside buttons in the theme's font.
+ *
+ * The `outline` preset is deliberately NOT used for these borders. It is
+ * #E3E8EF, which measures 1.23:1 against `base` — fine for a decorative
+ * divider, but WCAG 1.4.11 requires 3:1 for the boundary that identifies an
+ * interactive control. The border is derived from `contrast` instead, so every
+ * style variation gets a border that clears 3:1 without a per-variation value:
+ * measured 3.80:1 on default, 3.40:1 forest, 5.29:1 midnight, 5.50:1 neon,
+ * 3.45:1 sand. The plain `contrast-soft` line above it is the fallback for
+ * engines without color-mix().
+ *
+ * The block editor's quantity stepper is NOT in this selector. Giving its
+ * inner input a border and padding inflated it past its fixed-width wrapper
+ * and pushed the plus button outside the box — see the stepper rules below.
+ * ----------------------------------------------------------------------- */
+
+.woocommerce select,
+.woocommerce-page select,
+.wc-block-catalog-sorting select,
+.woocommerce .quantity input.qty {
+	background-color: var(--wp--preset--color--base);
+	border: 1px solid var(--wp--preset--color--contrast-soft);
+	border-color: color-mix(in srgb, var(--wp--preset--color--contrast) 52%, var(--wp--preset--color--base));
+	border-radius: var(--wp--custom--radius--small);
+	color: var(--wp--preset--color--contrast);
+	font-family: inherit;
+	font-size: var(--wp--preset--font-size--small);
+	line-height: 1.4;
+	min-height: 2.75rem;
+	padding: 0.5em 0.85em;
+}
+
+/* --------------------------------------------------------------------------
+ * Cart and Checkout block quantity stepper.
+ *
+ * WooCommerce ships this wrapper as:
+ *
+ *   .wc-block-components-quantity-selector {
+ *     border: 1px solid color-mix(in srgb, currentColor 30%, transparent);
+ *     border-radius: 4px; box-sizing: border-box;
+ *     display: flex; position: relative; width: 107px;
+ *   }
+ *
+ * Two problems follow from that. The width is pinned at 107px while the inner
+ * input is content-box, so any padding or border applied to the input is added
+ * to its width; the flex children then exceed 107px and the plus button
+ * renders outside the border, on top of the remove control. And the border is
+ * currentColor at 30% *alpha*, which lands near 1.6:1 against the page in
+ * every palette — it can never satisfy WCAG 1.4.11, so it must be replaced
+ * rather than tuned.
+ *
+ * The wrapper therefore owns an opaque, derived border and sizes to its
+ * content; the input carries no border or padding of its own. Woo also dims
+ * both buttons with opacity: 0.6, which rendered contrast-soft as #9399A1 —
+ * 2.86:1, below the 4.5:1 minimum. That dimming is removed here and reserved
+ * for the genuinely disabled state, which WCAG exempts.
+ *
+ * Selectors are doubled to outrank WooCommerce's own component stylesheet
+ * without !important, and without depending on which of the two enqueues last.
+ * ----------------------------------------------------------------------- */
+
+.wc-block-components-quantity-selector.wc-block-components-quantity-selector {
+	align-items: stretch;
+	background-color: var(--wp--preset--color--base);
+	border: 1px solid var(--wp--preset--color--contrast-soft);
+	border-color: color-mix(in srgb, var(--wp--preset--color--contrast) 52%, var(--wp--preset--color--base));
+	border-radius: var(--wp--custom--radius--small);
+	display: inline-flex;
+	margin: 0;
+	max-width: 100%;
+	width: auto;
+	/*
+	 * No overflow: hidden here. The focus rule at the top of this file draws a
+	 * 3px ring at a 3px offset, and clipping the wrapper would cut the ring off
+	 * the plus button — the last item against the border.
+	 */
+}
+
+/*
+ * The doubled class raises specificity above WooCommerce's own component
+ * stylesheet without resorting to !important.
+ */
+.wc-block-components-quantity-selector__input.wc-block-components-quantity-selector__input {
+	background: transparent;
+	border: 0;
+	border-radius: 0;
+	box-shadow: none;
+	color: var(--wp--preset--color--contrast);
+	flex: 0 1 3rem;
+	font-family: inherit;
+	font-size: var(--wp--preset--font-size--small);
+	min-height: 2.75rem;
+	min-width: 0;
+	padding: 0;
+	text-align: center;
+	width: 3rem;
+}
+
+.wc-block-components-quantity-selector__button.wc-block-components-quantity-selector__button {
+	align-items: center;
+	background: transparent;
+	border: 0;
+	color: var(--wp--preset--color--contrast);
+	cursor: pointer;
+	display: flex;
+	flex: 0 0 2.75rem; /* 44px — clears WCAG 2.2 Target Size (Minimum) */
+	font-size: var(--wp--preset--font-size--medium);
+	justify-content: center;
+	line-height: 1;
+	min-height: 2.75rem;
+	opacity: 1;
+	padding: 0;
+}
+
+.wc-block-components-quantity-selector__button:hover:not(:disabled) {
+	background-color: var(--wp--preset--color--base-alt);
+}
+
+/*
+ * Disabled controls are exempt from WCAG 1.4.3 and 1.4.11, but Woo left them
+ * pixel-identical to the enabled state, so a shopper at quantity 1 could not
+ * tell the minus button was inert. Muted to contrast-soft rather than faded,
+ * so it stays legible at 7.56:1 while clearly reading as unavailable.
+ */
+.wc-block-components-quantity-selector__button:disabled,
+.wc-block-components-quantity-selector__button[aria-disabled="true"] {
+	color: var(--wp--preset--color--contrast-soft);
+	cursor: not-allowed;
+	opacity: 1;
+}
+
+/*
+ * The remove control is destructive, yet WooCommerce rendered it at full
+ * strength beside two dimmed stepper buttons — the loudest thing in the row.
+ * Quieted, and given clear space so it stops reading as part of the stepper.
+ */
+.wc-block-cart-item__remove-link {
+	color: var(--wp--preset--color--contrast-soft);
+	margin-inline-start: var(--wp--preset--spacing--30);
+}
+
+.wc-block-cart-item__remove-link:hover,
+.wc-block-cart-item__remove-link:focus-visible {
+	color: var(--wp--preset--color--contrast);
+}
+
+.woocommerce select:hover,
+.woocommerce .quantity input.qty:hover {
+	border-color: var(--wp--preset--color--contrast-soft);
+}
+
+/*
+ * The native dropdown arrow is replaced only inside a wrapper we can hang our
+ * own chevron on. If WooCommerce ever changes that wrapper the select simply
+ * keeps its native arrow — it can never end up with no arrow at all.
+ */
+.woocommerce-ordering,
+.wc-block-catalog-sorting {
+	display: inline-block;
+	position: relative;
+}
+
+.woocommerce-ordering:has(> select) > select,
+.wc-block-catalog-sorting:has(> select) > select {
+	appearance: none;
+	-webkit-appearance: none;
+	padding-inline-end: 2.75rem;
+}
+
+/*
+ * WooCommerce nests these: div.wc-block-catalog-sorting > form.woocommerce-ordering
+ * > select. Matching both wrappers drew the chevron twice, so it is scoped to
+ * whichever wrapper actually holds the select.
+ */
+.woocommerce-ordering:has(> select)::after,
+.wc-block-catalog-sorting:has(> select)::after {
+	/*
+	 * Drawn as a mask rather than a background image so the arrow inherits
+	 * currentColor and follows every style variation.
+	 */
+	background-color: currentColor;
+	content: "";
+	height: 0.5rem;
+	inset-block-start: 50%;
+	inset-inline-end: 1rem;
+	mask-image: var(--blocknext-chevron);
+	-webkit-mask-image: var(--blocknext-chevron);
+	mask-repeat: no-repeat;
+	-webkit-mask-repeat: no-repeat;
+	mask-size: contain;
+	-webkit-mask-size: contain;
+	pointer-events: none;
+	position: absolute;
+	transform: translateY(-50%);
+	width: 0.75rem;
+}
+
+/* --------------------------------------------------------------------------
+ * Sale badges.
+ *
+ * The single-product badge was white on olive at 3.41:1, which fails WCAG AA.
+ * The shop badge was white on a white page — 1.00:1, visible only by a hairline
+ * border.
+ * ----------------------------------------------------------------------- */
+
+.woocommerce span.onsale,
+.wc-block-components-product-sale-badge {
+	background-color: var(--wp--preset--color--contrast);
+	border: 0;
+	border-radius: var(--wp--custom--radius--pill);
+	color: var(--wp--preset--color--base);
+	font-size: var(--wp--preset--font-size--x-small);
+	font-weight: 600;
+	left: auto;
+	letter-spacing: 0.04em;
+	line-height: 1;
+	margin: 0;
+	min-height: 0;
+	min-width: 0;
+	padding: 0.5em 0.9em;
+	text-transform: uppercase;
+	top: auto;
+}
+
+/* --------------------------------------------------------------------------
+ * Product imagery and cards.
+ *
+ * The theme rounds every other image and uses bordered cards in its own
+ * patterns; WooCommerce's grid had square images and no card at all.
+ * ----------------------------------------------------------------------- */
+
+.woocommerce ul.products li.product img,
+.woocommerce-product-gallery__image img,
+.wc-block-components-product-image img {
+	border-radius: var(--wp--custom--radius--large);
+}
+
+.wc-block-product {
+	background-color: var(--wp--preset--color--base);
+	border: 1px solid var(--wp--preset--color--outline);
+	border-radius: var(--wp--custom--radius--large);
+	padding: var(--wp--preset--spacing--40);
+}

@@ -1,0 +1,213 @@
+# Copyright (C) 2026 Nitin Patil
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: BlockNext 1.1.0\n"
+"Report-Msgid-Bugs-To: https://github.com/nitinpatil544\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2026-08-18 00:00+0000\n"
+"Language-Team: \n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: blocknext\n"
+
+#: inc/block-styles.php:35
+msgid "Card"
+msgstr ""
+
+#: inc/block-styles.php:43
+msgid "Surface"
+msgstr ""
+
+#: inc/block-styles.php:51
+msgid "Rounded"
+msgstr ""
+
+#: inc/block-styles.php:59
+msgid "Editorial"
+msgstr ""
+
+#: inc/block-styles.php:67
+msgid "Dotted"
+msgstr ""
+
+#: inc/block-styles.php:81
+msgid "Checklist"
+msgstr ""
+
+#: inc/patterns.php:23
+msgid "BlockNext: Hero"
+msgstr ""
+
+#: inc/patterns.php:24
+msgid "BlockNext: Features"
+msgstr ""
+
+#: inc/patterns.php:25
+msgid "BlockNext: Social proof"
+msgstr ""
+
+#: inc/patterns.php:26
+msgid "BlockNext: Call to action"
+msgstr ""
+
+#: inc/patterns.php:27
+msgid "BlockNext: Shop"
+msgstr ""
+
+#: inc/patterns.php:28
+msgid "BlockNext: Community"
+msgstr ""
+
+#: inc/patterns.php:29
+msgid "BlockNext: Full pages"
+msgstr ""
+
+#: inc/setup.php:87
+msgid "Sidebar"
+msgstr ""
+
+#: inc/setup.php:88
+msgid "Complementary content shown alongside the main column."
+msgstr ""
+
+#: patterns/cta-band.php:17
+msgid "Start building today"
+msgstr ""
+
+#: patterns/cta-band.php:21
+msgid "Download the theme, pick a style variation, and publish your first page in minutes."
+msgstr ""
+
+#: patterns/cta-band.php:27
+msgid "Download BlockNext"
+msgstr ""
+
+#: patterns/faq-accordion.php:18
+msgid "Common questions"
+msgstr ""
+
+#: patterns/faq-accordion.php:22
+msgid "Do I need a plugin to use this theme?"
+msgstr ""
+
+#: patterns/faq-accordion.php:24
+msgid "No. The theme works on its own. The companion plugin adds custom blocks, and the Pro version adds advanced blocks and starter sites."
+msgstr ""
+
+#: patterns/faq-accordion.php:30
+msgid "Will my content break if I switch themes?"
+msgstr ""
+
+#: patterns/faq-accordion.php:32
+msgid "No. All custom blocks live in the plugin rather than the theme, so your content survives a theme change."
+msgstr ""
+
+#: patterns/faq-accordion.php:38
+msgid "Does it work with page builders?"
+msgstr ""
+
+#: patterns/faq-accordion.php:40
+msgid "Yes. A blank canvas template and a full width template are included, so builders can take over the whole page."
+msgstr ""
+
+#: patterns/faq-accordion.php:46
+msgid "Is it accessible?"
+msgstr ""
+
+#: patterns/faq-accordion.php:48
+msgid "The theme targets WCAG 2.1 AA. Focus states are always visible, colour pairs meet contrast requirements, and motion respects the reduced-motion setting."
+msgstr ""
+
+#: patterns/features-grid.php:20
+msgid "Everything included"
+msgstr ""
+
+#: patterns/features-grid.php:23
+msgid "A design system, not a template"
+msgstr ""
+
+#: patterns/features-grid.php:36
+msgid "Patterns for every section"
+msgstr ""
+
+#: patterns/features-grid.php:39
+msgid "Heroes, features, pricing and full page layouts. Insert one and edit the text — no code required."
+msgstr ""
+
+#: patterns/features-grid.php:51 patterns/stats-band.php:44
+msgid "Style variations"
+msgstr ""
+
+#: patterns/features-grid.php:54
+msgid "Reskin the entire site in one click. Every pattern adapts because nothing is hard-coded."
+msgstr ""
+
+#: patterns/features-grid.php:66
+msgid "Fast by default"
+msgstr ""
+
+#: patterns/features-grid.php:69
+msgid "No jQuery, no third-party font requests, and assets that load only when a block is on the page."
+msgstr ""
+
+#: patterns/hero-split.php:21
+msgid "Full Site Editing block theme"
+msgstr ""
+
+#: patterns/hero-split.php:25
+msgid "Build anything with one theme."
+msgstr ""
+
+#: patterns/hero-split.php:29
+msgid "A complete design system in theme.json, fluid typography, multiple style variations, and swappable header and footer parts. Edit every pixel in the Site Editor."
+msgstr ""
+
+#: patterns/hero-split.php:35
+msgid "Get started"
+msgstr ""
+
+#: patterns/hero-split.php:38
+msgid "View the demo"
+msgstr ""
+
+#: patterns/stats-band.php:24
+msgid "Patterns"
+msgstr ""
+
+#: patterns/stats-band.php:34
+msgid "Custom blocks"
+msgstr ""
+
+#: patterns/stats-band.php:54
+msgid "GPL licensed"
+msgstr ""
+
+#: patterns/testimonials-three.php:18
+msgid "Trusted by builders"
+msgstr ""
+
+#: patterns/testimonials-three.php:32
+msgid "\"The first block theme where the checkout actually looked designed out of the box.\""
+msgstr ""
+
+#: patterns/testimonials-three.php:35
+msgid "Priya Sharma — Freelance developer"
+msgstr ""
+
+#: patterns/testimonials-three.php:50
+msgid "\"Eight style variations meant I shipped three client sites from one theme.\""
+msgstr ""
+
+#: patterns/testimonials-three.php:53
+msgid "Marcus Reed — Agency owner"
+msgstr ""
+
+#: patterns/testimonials-three.php:68
+msgid "\"The member directory finally looks like part of the site, not bolted on.\""
+msgstr ""
+
+#: patterns/testimonials-three.php:71
+msgid "Elena Kovac — Community manager"
+msgstr ""

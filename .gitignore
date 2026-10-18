@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# Editors
+.idea/
+.vscode/
+
+# Dependencies — none today, listed so a future build step cannot leak them
+node_modules/
+vendor/
+
+# Pre-fix audit backups
+_to_delete/
+
+# Local environment
+.env
+*.log

@@ -1,0 +1,28 @@
+<?php
+/**
+ * BlockNext theme bootstrap.
+ *
+ * Loads the theme modules. All feature code lives in inc/ so this file
+ * stays readable as the theme grows.
+ *
+ * @package BlockNext
+ * @since   1.0.0
+ */
+
+defined( 'ABSPATH' ) || exit;
+
+/**
+ * Theme constants.
+ */
+define( 'BLOCKNEXT_VERSION', '1.0.3' );
+define( 'BLOCKNEXT_DIR', get_template_directory() );
+define( 'BLOCKNEXT_URI', get_template_directory_uri() );
+
+/**
+ * Load theme modules.
+ */
+require_once BLOCKNEXT_DIR . '/inc/setup.php';
+require_once BLOCKNEXT_DIR . '/inc/enqueue.php';
+require_once BLOCKNEXT_DIR . '/inc/block-styles.php';
+require_once BLOCKNEXT_DIR . '/inc/patterns.php';
+require_once BLOCKNEXT_DIR . '/inc/template-functions.php';

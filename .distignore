@@ -1,0 +1,19 @@
+# Files and folders excluded from the WordPress.org release ZIP.
+# Used by: wp dist-archive .
+
+/.git
+/.github
+/.dev
+/_to_delete
+/node_modules
+/vendor
+/assets/scss
+.gitignore
+.distignore
+CLAUDE.md
+composer.json
+composer.lock
+package.json
+package-lock.json
+phpcs.xml.dist
+.DS_Store

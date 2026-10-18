@@ -44,8 +44,8 @@
 
 		<!-- wp:column {"verticalAlignment":"center"} -->
 		<div class="wp-block-column is-vertically-aligned-center">
-			<!-- wp:group {"style":{"dimensions":{"aspectRatio":"4/3"},"border":{"radius":"var:custom|radius|x-large"}},"gradient":"surface-soft","layout":{"type":"constrained","justifyContent":"center"}} -->
-			<div class="wp-block-group has-surface-soft-gradient-background has-background" style="border-radius:var(--wp--custom--radius--x-large);aspect-ratio:4/3"></div>
+			<!-- wp:group {"className":"blocknext-media-frame","style":{"border":{"radius":"var:custom|radius|x-large"}},"gradient":"surface-soft","layout":{"type":"constrained"}} -->
+			<div class="wp-block-group blocknext-media-frame has-surface-soft-gradient-background has-background" style="border-radius:var(--wp--custom--radius--x-large)"></div>
 			<!-- /wp:group -->
 		</div>
 		<!-- /wp:column -->

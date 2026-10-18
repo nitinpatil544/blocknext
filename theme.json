@@ -27,15 +27,15 @@
 			"defaultPalette": false,
 			"palette": [
 				{ "slug": "base", "color": "#FFFFFF", "name": "Base" },
-				{ "slug": "base-alt", "color": "#F5F7FA", "name": "Base alt" },
-				{ "slug": "surface", "color": "#EEF3FF", "name": "Surface" },
 				{ "slug": "contrast", "color": "#0D1117", "name": "Contrast" },
-				{ "slug": "contrast-soft", "color": "#4B5563", "name": "Contrast soft" },
-				{ "slug": "outline", "color": "#E3E8EF", "name": "Outline" },
 				{ "slug": "primary", "color": "#2A5FE6", "name": "Primary" },
-				{ "slug": "primary-dark", "color": "#1E4BD8", "name": "Primary dark" },
 				{ "slug": "secondary", "color": "#0FB5A0", "name": "Secondary" },
 				{ "slug": "accent", "color": "#FFB020", "name": "Accent" },
+				{ "slug": "primary-dark", "color": "#1E4BD8", "name": "Primary dark" },
+				{ "slug": "contrast-soft", "color": "#4B5563", "name": "Contrast soft" },
+				{ "slug": "base-alt", "color": "#F5F7FA", "name": "Base alt" },
+				{ "slug": "surface", "color": "#EEF3FF", "name": "Surface" },
+				{ "slug": "outline", "color": "#E3E8EF", "name": "Outline" },
 				{ "slug": "danger", "color": "#C7272C", "name": "Danger" }
 			],
 			"gradients": [

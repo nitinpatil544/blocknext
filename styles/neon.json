@@ -84,21 +84,5 @@
 				}
 			]
 		}
-	},
-	"styles": {
-		"elements": {
-			"button": {
-				"color": {
-					"background": "#C9FF3D",
-					"text": "#0A0A0A"
-				},
-				":hover": {
-					"color": {
-						"background": "#B4E52F",
-						"text": "#0A0A0A"
-					}
-				}
-			}
-		}
 	}
 }

@@ -24,13 +24,5 @@
 				{ "slug": "contrast-deep", "name": "Contrast deep", "gradient": "linear-gradient(135deg, #1F1B16 0%, #6B5F52 100%)" }
 			]
 		}
-	},
-	"styles": {
-		"elements": {
-			"button": {
-				"color": { "background": "#8E4C29", "text": "#FAF7F2" },
-				":hover": { "color": { "background": "#6F3A1F", "text": "#FAF7F2" } }
-			}
-		}
 	}
 }

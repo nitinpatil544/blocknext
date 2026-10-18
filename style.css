@@ -6,7 +6,7 @@ Description: A modern Full Site Editing block theme for content, commerce and co
 Requires at least: 6.7
 Tested up to: 6.8
 Requires PHP: 7.4
-Version: 1.2.0
+Version: 1.2.1
 License: GNU General Public License v2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 Text Domain: blocknext
@@ -23,6 +23,11 @@ BlockNext is distributed under the terms of the GNU GPL v2 or later.
 
 :root {
 	--blocknext-transition: 200ms cubic-bezier(0.4, 0, 0.2, 1);
+
+	/* One glyph size for the small square controls in the header. Icon size
+	 * is not a theme.json preset, so it is a theme variable rather than a
+	 * hardcoded value repeated in each rule. */
+	--blocknext-header-control: 1.75rem;
 	--blocknext-chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5 6 6.5l5-5' fill='none' stroke='%23000' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
 }
 
@@ -369,6 +374,42 @@ BlockNext is distributed under the terms of the GNU GPL v2 or later.
 	border: 1px solid var(--wp--preset--color--outline);
 	border-radius: var(--wp--custom--radius--large);
 	padding: var(--wp--preset--spacing--40);
+}
+
+/* --------------------------------------------------------------------------
+ * Header account and cart controls.
+ *
+ * WooCommerce sizes these two independently and they never agree: the cart
+ * glyph renders at 22.5px while the account avatar lands at 20.7px, so the
+ * pair reads as mismatched even though both sit in equal boxes. Both are
+ * given one glyph size here. The cart button grows with its icon, which
+ * takes its hit area to 43px -- comfortably past the 24px minimum in
+ * WCAG 2.2 target size.
+ *
+ * The two are also pulled together. They are sibling blocks in a flex group
+ * whose blockGap is spacing 40, and a flex gap cannot vary per item, so the
+ * cart is pulled back by the difference between that gap and the tighter one
+ * this pair should have. Both sides of the subtraction are presets, so the
+ * pair stays in step with the rest of the header at every viewport width.
+ *
+ * The icon selector is doubled to outrank WooCommerce's own stylesheet
+ * without !important.
+ * ----------------------------------------------------------------------- */
+
+:where(header) .wc-block-customer-account__visual,
+:where(header) .wc-block-customer-account__visual img,
+:where(header) .wc-block-mini-cart__icon.wc-block-mini-cart__icon {
+	block-size: var(--blocknext-header-control);
+	inline-size: var(--blocknext-header-control);
+}
+
+:where(header) .wc-block-customer-account__visual img {
+	border-radius: var(--wp--custom--radius--pill);
+	object-fit: cover;
+}
+
+:where(header) .wp-block-woocommerce-customer-account + .wc-block-mini-cart {
+	margin-inline-start: calc(var(--wp--preset--spacing--20) - var(--wp--preset--spacing--40));
 }
 
 /* --------------------------------------------------------------------------

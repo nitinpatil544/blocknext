@@ -7,7 +7,7 @@ BlockNext ships a complete design system in `theme.json` — every colour, font 
 - **Requires WordPress:** 6.7 or later
 - **Requires PHP:** 7.4 or later
 - **Tested up to:** WordPress 6.8
-- **Version:** 1.2.0
+- **Version:** 1.2.1
 - **Licence:** GPL-2.0-or-later
 
 ## Installation

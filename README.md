@@ -7,7 +7,7 @@ BlockNext ships a complete design system in `theme.json` — every colour, font 
 - **Requires WordPress:** 6.7 or later
 - **Requires PHP:** 7.4 or later
 - **Tested up to:** WordPress 6.8
-- **Version:** 1.1.0
+- **Version:** 1.2.0
 - **Licence:** GPL-2.0-or-later
 
 ## Installation
@@ -36,7 +36,7 @@ Download a release ZIP and install it through Appearance → Themes → Add New 
 | `templates/` | Block templates — front page, index, single, archive, search, 404, and page variants |
 | `parts/` | Header and footer template parts |
 | `patterns/` | Block patterns, registered under the `blocknext/` namespace |
-| `styles/` | Style variations: Atlas, Forest, Midnight, Neon, Press, Sand and Signal |
+| `styles/` | Style variations: seven hue swaps (Slate, Fern, Lagoon, Iris, Orchid, Ruby, Ember) and four full styles (Midnight, Neon, Press, Sand) |
 | `inc/` | PHP includes loaded by `functions.php` |
 | `assets/` | Fonts and images bundled with the theme |
 | `languages/` | Translation files |

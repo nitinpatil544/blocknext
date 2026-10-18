@@ -1,0 +1,28 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Fern",
+	"settings": {
+		"color": {
+			"palette": [
+				{ "slug": "base", "color": "#FFFFFF", "name": "Base" },
+				{ "slug": "contrast", "color": "#0D1117", "name": "Contrast" },
+				{ "slug": "primary", "color": "#15803D", "name": "Primary" },
+				{ "slug": "primary-dark", "color": "#166534", "name": "Primary dark" },
+				{ "slug": "secondary", "color": "#0F766E", "name": "Secondary" },
+				{ "slug": "accent", "color": "#B45309", "name": "Accent" },
+				{ "slug": "contrast-soft", "color": "#4B5563", "name": "Contrast soft" },
+				{ "slug": "base-alt", "color": "#F5F7FA", "name": "Base alt" },
+				{ "slug": "surface", "color": "#ECF6EF", "name": "Surface" },
+				{ "slug": "outline", "color": "#E3E8EF", "name": "Outline" },
+				{ "slug": "danger", "color": "#C7272C", "name": "Danger" }
+			],
+			"gradients": [
+				{ "slug": "primary-fade", "name": "Primary fade", "gradient": "linear-gradient(135deg, #15803D 0%, #0F766E 100%)" },
+				{ "slug": "sunrise", "name": "Sunrise", "gradient": "linear-gradient(120deg, #B45309 0%, #C7272C 100%)" },
+				{ "slug": "surface-soft", "name": "Surface soft", "gradient": "linear-gradient(180deg, #ECF6EF 0%, #FFFFFF 100%)" },
+				{ "slug": "contrast-deep", "name": "Contrast deep", "gradient": "linear-gradient(135deg, #0D1117 0%, #1E2A3D 100%)" }
+			]
+		}
+	}
+}

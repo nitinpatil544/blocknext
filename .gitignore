@@ -15,3 +15,6 @@ _to_delete/
 # Local environment
 .env
 *.log
+
+# Local AI assistant notes (not part of the theme)
+CLAUDE.md

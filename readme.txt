@@ -4,7 +4,7 @@ Contributors: nitinp544
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.3.4
+Stable tag: 1.0.0
 License: GNU General Public License v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Tags: full-site-editing, block-patterns, style-variations, blog, e-commerce, portfolio, one-column, two-columns, wide-blocks, custom-colors, custom-logo, custom-menu, editor-style, featured-images, rtl-language-support, translation-ready, threaded-comments
@@ -101,31 +101,10 @@ other scripts fall back to the system font stack declared in theme.json.
 
 == Changelog ==
 
-= 1.3.4 =
-* New screenshot: a real capture of the landing page starter in the default style.
-* Mobile menu: left-aligned full-screen list with large rows, divided items, indented submenu, 44px open and close buttons and safe-area padding.
-* Compact header button on phones.
-
-= 1.3.3 =
-* WooCommerce checkout now shows the normal header menu and footer, so customers can reach policies and support.
-* My Account page: two-column layout aligned with the page title, vertical menu with a clear active state, bordered content panel, and matching tables, forms and buttons.
-* Accordion (Details block): whole row is clickable, turning chevron, smooth open and close where the browser supports it.
-
-= 1.3.2 =
-* Redesigned navigation submenus: rounded panel, 44px targets, hover and focus states, turning arrow.
-* The stylesheet is now loaded from the parent theme, so child themes keep the parent's styles.
-* The stylesheet version number follows the Version header, so visitors always receive fresh CSS after an update.
-* Footer headings are level 2 so the heading order never skips.
-* Removed an empty Buttons block from the header.
-* Updated the translation template and the "Tested up to" version.
-
-= 1.3.1 =
-* Rebuilt query pagination: larger targets, centred layout, stacked on small screens.
-
-= 1.3.0 =
-* Added 15 section patterns and four full-page starters.
-* Eleven style variations: seven colour schemes and four full styles, including a dark mode and an editorial serif style.
-* Tighter header avatar and cart icons.
-
 = 1.0.0 =
 * Initial release.
+* Full Site Editing block theme with all design values defined in theme.json.
+* 22 patterns: 18 sections and four full-page starters.
+* Eleven style variations, including a dark mode and an editorial serif style.
+* Styled WooCommerce cart, checkout and My Account pages.
+* Responsive header with a full-screen mobile menu and styled submenus.

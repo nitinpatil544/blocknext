@@ -102,6 +102,7 @@ other scripts fall back to the system font stack declared in theme.json.
 == Changelog ==
 
 = 1.3.3 =
+* WooCommerce checkout now shows the normal header menu and footer, so customers can reach policies and support.
 * My Account page: two-column layout aligned with the page title, vertical menu with a clear active state, bordered content panel, and matching tables, forms and buttons.
 * Accordion (Details block): whole row is clickable, turning chevron, smooth open and close where the browser supports it.
 

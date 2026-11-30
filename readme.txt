@@ -4,7 +4,7 @@ Contributors: nitinpatil
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.3.3
+Stable tag: 1.3.4
 License: GNU General Public License v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Tags: full-site-editing, block-patterns, style-variations, blog, e-commerce, portfolio, one-column, two-columns, wide-blocks, custom-colors, custom-logo, custom-menu, editor-style, featured-images, rtl-language-support, translation-ready, threaded-comments
@@ -100,6 +100,10 @@ Only the Latin subset is bundled, to keep the download small. Sites written in
 other scripts fall back to the system font stack declared in theme.json.
 
 == Changelog ==
+
+= 1.3.4 =
+* Mobile menu: left-aligned full-screen list with large rows, divided items, indented submenu, 44px open and close buttons and safe-area padding.
+* Compact header button on phones.
 
 = 1.3.3 =
 * WooCommerce checkout now shows the normal header menu and footer, so customers can reach policies and support.

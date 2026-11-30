@@ -14,7 +14,13 @@ defined( 'ABSPATH' ) || exit;
 /**
  * Theme constants.
  */
-define( 'BLOCKNEXT_VERSION', '1.0.3' );
+/*
+ * Read from the stylesheet header rather than typed here. A literal drifts
+ * the moment style.css is bumped and nothing reports it: the constant feeds
+ * the ?ver= on the enqueued stylesheet, so a stale value leaves every
+ * returning visitor on the cached CSS from the previous release.
+ */
+define( 'BLOCKNEXT_VERSION', wp_get_theme()->get( 'Version' ) );
 define( 'BLOCKNEXT_DIR', get_template_directory() );
 define( 'BLOCKNEXT_URI', get_template_directory_uri() );
 

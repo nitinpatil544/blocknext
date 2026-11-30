@@ -923,6 +923,12 @@ BlockNext is distributed under the terms of the GNU GPL v2 or later.
 	min-inline-size: 2.75rem;
 }
 
+/* Core makes the close button display:block, so flex centring does not apply to it. */
+.wp-block-navigation .wp-block-navigation__responsive-container-close svg {
+	margin-block: calc((2.75rem - var(--blocknext-header-control)) / 2);
+	margin-inline: auto;
+}
+
 .wp-block-navigation .wp-block-navigation__responsive-container-open:hover,
 .wp-block-navigation .wp-block-navigation__responsive-container-close:hover {
 	background-color: var(--wp--preset--color--base-alt);

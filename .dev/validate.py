@@ -284,6 +284,8 @@ COLOUR_PAIRS = [
     ("base", "contrast", "text on inverted band", 4.5),
     ("primary", "base-alt", "link on alt surface", 4.5),
     ("danger", "base", "error text", 4.5),
+    ("primary-dark", "base-alt", "hovered link on alt surface", 4.5),
+    ("primary-dark", "surface", "active account link on surface", 4.5),
 ]
 
 # text colour slug, gradient slug, what it is

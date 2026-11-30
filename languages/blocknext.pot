@@ -2,74 +2,243 @@
 # This file is distributed under the GNU General Public License v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: BlockNext 1.1.0\n"
+"Project-Id-Version: BlockNext 1.3.2\n"
 "Report-Msgid-Bugs-To: https://github.com/nitinpatil544\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"PO-Revision-Date: 2026-08-18 00:00+0000\n"
+"POT-Creation-Date: 2026-11-30 06:31+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Language-Team: \n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Domain: blocknext\n"
 
-#: inc/block-styles.php:35
-msgid "Card"
+#: patterns/features-grid.php:20
+msgid "Everything included"
 msgstr ""
 
-#: inc/block-styles.php:43
-msgid "Surface"
+#: patterns/features-grid.php:23
+msgid "A design system, not a template"
 msgstr ""
 
-#: inc/block-styles.php:51
-msgid "Rounded"
+#: patterns/features-grid.php:36
+msgid "Patterns for every section"
 msgstr ""
 
-#: inc/block-styles.php:59
-msgid "Editorial"
+#: patterns/features-grid.php:39
+msgid "Heroes, features, pricing and full page layouts. Insert one and edit the text — no code required."
 msgstr ""
 
-#: inc/block-styles.php:67
-msgid "Dotted"
+#: patterns/features-grid.php:51 patterns/stats-band.php:44
+msgid "Style variations"
 msgstr ""
 
-#: inc/block-styles.php:81
-msgid "Checklist"
+#: patterns/features-grid.php:54
+msgid "Reskin the entire site in one click. Every pattern adapts because nothing is hard-coded."
 msgstr ""
 
-#: inc/patterns.php:23
-msgid "BlockNext: Hero"
+#: patterns/features-grid.php:66
+msgid "Fast by default"
 msgstr ""
 
-#: inc/patterns.php:24
-msgid "BlockNext: Features"
+#: patterns/features-grid.php:69
+msgid "No jQuery, no third-party font requests, and assets that load only when a block is on the page."
 msgstr ""
 
-#: inc/patterns.php:25
-msgid "BlockNext: Social proof"
+#. translators: Pattern title.
+#: patterns/features-grid.php:1
+msgid "Three column feature grid"
 msgstr ""
 
-#: inc/patterns.php:26
-msgid "BlockNext: Call to action"
+#. translators: Pattern description.
+#: patterns/features-grid.php:1
+msgid "A centred section heading above three feature cards."
 msgstr ""
 
-#: inc/patterns.php:27
-msgid "BlockNext: Shop"
+#. translators: Pattern keyword.
+#: patterns/features-grid.php:1
+msgid "features"
 msgstr ""
 
-#: inc/patterns.php:28
-msgid "BlockNext: Community"
+#. translators: Pattern keyword.
+#: patterns/features-grid.php:1 patterns/page-services.php:1
+msgid "services"
 msgstr ""
 
-#: inc/patterns.php:29
-msgid "BlockNext: Full pages"
+#. translators: Pattern keyword.
+#: patterns/features-grid.php:1
+msgid "columns"
 msgstr ""
 
-#: inc/setup.php:87
-msgid "Sidebar"
+#. translators: Pattern keyword.
+#: patterns/features-grid.php:1
+msgid "icons"
 msgstr ""
 
-#: inc/setup.php:88
-msgid "Complementary content shown alongside the main column."
+#. translators: Pattern keyword.
+#: patterns/features-grid.php:1 patterns/gallery-grid.php:1 patterns/posts-grid.php:1
+msgid "grid"
+msgstr ""
+
+#: patterns/404-content.php:26
+msgid "That page has moved on"
+msgstr ""
+
+#: patterns/404-content.php:30
+msgid "The page you were looking for does not exist. Try a search, or start again from the homepage."
+msgstr ""
+
+#: patterns/404-content.php:33
+msgid "Search"
+msgstr ""
+
+#: patterns/404-content.php:33
+msgid "Search this site…"
+msgstr ""
+
+#: patterns/404-content.php:38
+msgid "Back to homepage"
+msgstr ""
+
+#. translators: Pattern title.
+#: patterns/404-content.php:1
+msgid "404 content"
+msgstr ""
+
+#. translators: Pattern description.
+#: patterns/404-content.php:1
+msgid "The body of the \"page not found\" template."
+msgstr ""
+
+#. translators: Pattern title.
+#: patterns/page-about.php:1
+msgid "Page: About"
+msgstr ""
+
+#. translators: Pattern description.
+#: patterns/page-about.php:1
+msgid "A full about page: story, process, team, a quote and a call to action."
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/page-about.php:1 patterns/team-grid.php:1 patterns/about-split.php:1
+msgid "about"
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/page-about.php:1
+msgid "company"
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/page-about.php:1 patterns/about-split.php:1
+msgid "story"
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/page-about.php:1 patterns/team-grid.php:1
+msgid "team"
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/page-about.php:1
+msgid "who we are"
+msgstr ""
+
+#: patterns/team-grid.php:14
+msgid "Priya Sharma"
+msgstr ""
+
+#: patterns/team-grid.php:14
+msgid "Founder"
+msgstr ""
+
+#: patterns/team-grid.php:15
+msgid "Marcus Reed"
+msgstr ""
+
+#: patterns/team-grid.php:15
+msgid "Lead developer"
+msgstr ""
+
+#: patterns/team-grid.php:16
+msgid "Elena Kovac"
+msgstr ""
+
+#: patterns/team-grid.php:16
+msgid "Designer"
+msgstr ""
+
+#: patterns/team-grid.php:17
+msgid "Tomas Lind"
+msgstr ""
+
+#: patterns/team-grid.php:17
+msgid "Support"
+msgstr ""
+
+#: patterns/team-grid.php:23
+msgid "The people behind it"
+msgstr ""
+
+#. translators: Pattern title.
+#: patterns/team-grid.php:1
+msgid "Team grid"
+msgstr ""
+
+#. translators: Pattern description.
+#: patterns/team-grid.php:1
+msgid "Four team members with a portrait placeholder, name and role."
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/team-grid.php:1
+msgid "people"
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/team-grid.php:1
+msgid "staff"
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/team-grid.php:1
+msgid "profiles"
+msgstr ""
+
+#. translators: Pattern title.
+#: patterns/page-landing.php:1
+msgid "Page: Landing"
+msgstr ""
+
+#. translators: Pattern description.
+#: patterns/page-landing.php:1
+msgid "A full landing page: hero, logos, features, stats, testimonials and a call to action."
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/page-landing.php:1
+msgid "landing"
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/page-landing.php:1
+msgid "home"
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/page-landing.php:1
+msgid "front page"
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/page-landing.php:1
+msgid "marketing"
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/page-landing.php:1
+msgid "start"
 msgstr ""
 
 #: patterns/cta-band.php:17
@@ -82,6 +251,499 @@ msgstr ""
 
 #: patterns/cta-band.php:27
 msgid "Download BlockNext"
+msgstr ""
+
+#. translators: Pattern title.
+#: patterns/cta-band.php:1
+msgid "Call to action band"
+msgstr ""
+
+#. translators: Pattern description.
+#: patterns/cta-band.php:1
+msgid "A full-width gradient band with a heading, supporting line and a button."
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/cta-band.php:1
+msgid "cta"
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/cta-band.php:1
+msgid "call to action"
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/cta-band.php:1 patterns/hero-split.php:1
+msgid "banner"
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/cta-band.php:1 patterns/newsletter-signup.php:1
+msgid "signup"
+msgstr ""
+
+#: patterns/stats-band.php:24
+msgid "Patterns"
+msgstr ""
+
+#: patterns/stats-band.php:34
+msgid "Custom blocks"
+msgstr ""
+
+#: patterns/stats-band.php:54
+msgid "GPL licensed"
+msgstr ""
+
+#. translators: Pattern title.
+#: patterns/stats-band.php:1
+msgid "Statistics band"
+msgstr ""
+
+#. translators: Pattern description.
+#: patterns/stats-band.php:1
+msgid "Four key numbers on a dark rounded band."
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/stats-band.php:1
+msgid "stats"
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/stats-band.php:1
+msgid "numbers"
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/stats-band.php:1
+msgid "metrics"
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/stats-band.php:1
+msgid "counter"
+msgstr ""
+
+#: patterns/process-steps.php:14
+msgid "Choose a style"
+msgstr ""
+
+#: patterns/process-steps.php:14
+msgid "Pick a variation and the whole site follows it. Nothing is hardcoded, so you can change your mind later."
+msgstr ""
+
+#: patterns/process-steps.php:15
+msgid "Build with patterns"
+msgstr ""
+
+#: patterns/process-steps.php:15
+msgid "Drop in a hero, a pricing table, a team grid. Edit the text and the layout holds."
+msgstr ""
+
+#: patterns/process-steps.php:16
+msgid "Publish and adjust"
+msgstr ""
+
+#: patterns/process-steps.php:16
+msgid "Change spacing, colour and type in the Site Editor. No code, no child theme."
+msgstr ""
+
+#: patterns/process-steps.php:22
+msgid "How it works"
+msgstr ""
+
+#. translators: Pattern title.
+#: patterns/process-steps.php:1
+msgid "Process steps"
+msgstr ""
+
+#. translators: Pattern description.
+#: patterns/process-steps.php:1
+msgid "Three numbered steps describing how something works."
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/process-steps.php:1
+msgid "process"
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/process-steps.php:1
+msgid "steps"
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/process-steps.php:1
+msgid "how it works"
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/process-steps.php:1
+msgid "timeline"
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/process-steps.php:1
+msgid "onboarding"
+msgstr ""
+
+#. translators: Pattern title.
+#: patterns/page-contact.php:1
+msgid "Page: Contact"
+msgstr ""
+
+#. translators: Pattern description.
+#: patterns/page-contact.php:1
+msgid "A full contact page: details, an enquiry area, common questions and a newsletter signup."
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/page-contact.php:1 patterns/contact-details.php:1
+msgid "contact"
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/page-contact.php:1 patterns/contact-details.php:1
+msgid "enquiry"
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/page-contact.php:1
+msgid "get in touch"
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/page-contact.php:1 patterns/contact-details.php:1 patterns/newsletter-signup.php:1
+msgid "email"
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/page-contact.php:1 patterns/contact-details.php:1
+msgid "form"
+msgstr ""
+
+#: patterns/product-feature.php:30
+msgid "New this season"
+msgstr ""
+
+#: patterns/product-feature.php:33
+msgid "Built to be kept, not replaced"
+msgstr ""
+
+#: patterns/product-feature.php:36
+msgid "Describe the product in a sentence or two. Say what it is made of, who it is for, and the one thing that makes a visitor choose it over the alternative."
+msgstr ""
+
+#: patterns/product-feature.php:40
+msgid "Free delivery over a set amount"
+msgstr ""
+
+#: patterns/product-feature.php:41
+msgid "Thirty day returns, no questions"
+msgstr ""
+
+#: patterns/product-feature.php:42
+msgid "Two year guarantee"
+msgstr ""
+
+#: patterns/product-feature.php:48
+msgid "Shop the range"
+msgstr ""
+
+#. translators: Pattern title.
+#: patterns/product-feature.php:1
+msgid "Product feature row"
+msgstr ""
+
+#. translators: Pattern description.
+#: patterns/product-feature.php:1
+msgid "A product or feature described beside a media placeholder."
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/product-feature.php:1
+msgid "product"
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/product-feature.php:1
+msgid "feature"
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/product-feature.php:1
+msgid "detail"
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/product-feature.php:1
+msgid "shop"
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/product-feature.php:1
+msgid "highlight"
+msgstr ""
+
+#: patterns/contact-details.php:22
+msgid "Get in touch"
+msgstr ""
+
+#: patterns/contact-details.php:25
+msgid "Tell us what you are building and we will reply within one working day."
+msgstr ""
+
+#: patterns/contact-details.php:30
+msgid "Email"
+msgstr ""
+
+#: patterns/contact-details.php:33
+msgid "hello@example.com"
+msgstr ""
+
+#: patterns/contact-details.php:36
+msgid "Studio"
+msgstr ""
+
+#: patterns/contact-details.php:39
+msgid "Replace with your street address, city and postcode."
+msgstr ""
+
+#: patterns/contact-details.php:51
+msgid "Send a message"
+msgstr ""
+
+#: patterns/contact-details.php:54
+msgid "Replace this card with the form block from your form plugin. The card styling will wrap whatever you put inside it."
+msgstr ""
+
+#. translators: Pattern title.
+#: patterns/contact-details.php:1
+msgid "Contact details"
+msgstr ""
+
+#. translators: Pattern description.
+#: patterns/contact-details.php:1
+msgid "Contact details beside room for an enquiry form."
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/contact-details.php:1
+msgid "address"
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/contact-details.php:1
+msgid "phone"
+msgstr ""
+
+#: patterns/newsletter-signup.php:17
+msgid "One email a month"
+msgstr ""
+
+#: patterns/newsletter-signup.php:20
+msgid "New patterns, release notes and the occasional build tip. No noise, and you can leave whenever you like."
+msgstr ""
+
+#: patterns/newsletter-signup.php:23
+msgid "Replace this line with the signup form from your newsletter plugin."
+msgstr ""
+
+#. translators: Pattern title.
+#: patterns/newsletter-signup.php:1
+msgid "Newsletter signup"
+msgstr ""
+
+#. translators: Pattern description.
+#: patterns/newsletter-signup.php:1
+msgid "A centred heading, a short line of text and room for a signup form."
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/newsletter-signup.php:1
+msgid "newsletter"
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/newsletter-signup.php:1
+msgid "subscribe"
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/newsletter-signup.php:1
+msgid "mailing list"
+msgstr ""
+
+#: patterns/about-split.php:30
+msgid "About us"
+msgstr ""
+
+#: patterns/about-split.php:33
+msgid "We started with one stubborn problem"
+msgstr ""
+
+#: patterns/about-split.php:36
+msgid "Open with the problem you kept running into, not with your founding date. A visitor decides whether to keep reading in the first sentence."
+msgstr ""
+
+#: patterns/about-split.php:39
+msgid "Then say what you built, who it is for, and what has changed since. Two short paragraphs beat one long one."
+msgstr ""
+
+#. translators: Pattern title.
+#: patterns/about-split.php:1
+msgid "About split"
+msgstr ""
+
+#. translators: Pattern description.
+#: patterns/about-split.php:1
+msgid "A story told beside a tall media placeholder."
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/about-split.php:1
+msgid "introduction"
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/about-split.php:1
+msgid "media"
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/about-split.php:1
+msgid "split"
+msgstr ""
+
+#: patterns/gallery-grid.php:14
+msgid "Harbour Coffee"
+msgstr ""
+
+#: patterns/gallery-grid.php:14
+msgid "Brand and storefront"
+msgstr ""
+
+#: patterns/gallery-grid.php:15
+msgid "Field Notes"
+msgstr ""
+
+#: patterns/gallery-grid.php:15
+msgid "Editorial site"
+msgstr ""
+
+#: patterns/gallery-grid.php:16
+msgid "Northwind"
+msgstr ""
+
+#: patterns/gallery-grid.php:16
+msgid "Product launch"
+msgstr ""
+
+#: patterns/gallery-grid.php:17
+msgid "Studio Vale"
+msgstr ""
+
+#: patterns/gallery-grid.php:17
+msgid "Portfolio"
+msgstr ""
+
+#: patterns/gallery-grid.php:18
+msgid "Trellis"
+msgstr ""
+
+#: patterns/gallery-grid.php:18
+msgid "Membership site"
+msgstr ""
+
+#: patterns/gallery-grid.php:19
+msgid "Orchard"
+msgstr ""
+
+#: patterns/gallery-grid.php:19
+msgid "Online shop"
+msgstr ""
+
+#: patterns/gallery-grid.php:25
+msgid "Selected work"
+msgstr ""
+
+#. translators: Pattern title.
+#: patterns/gallery-grid.php:1
+msgid "Portfolio grid"
+msgstr ""
+
+#. translators: Pattern description.
+#: patterns/gallery-grid.php:1
+msgid "Six project tiles with a caption under each."
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/gallery-grid.php:1
+msgid "portfolio"
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/gallery-grid.php:1
+msgid "gallery"
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/gallery-grid.php:1
+msgid "work"
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/gallery-grid.php:1
+msgid "projects"
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/gallery-grid.php:1
+msgid "case studies"
+msgstr ""
+
+#: patterns/quote-feature.php:19
+msgid "We rebuilt the whole site in a weekend and the client picked a different colour scheme on the Monday. Nothing broke, because nothing was hardcoded."
+msgstr ""
+
+#: patterns/quote-feature.php:21
+msgid "Marcus Reed, agency owner"
+msgstr ""
+
+#. translators: Pattern title.
+#: patterns/quote-feature.php:1
+msgid "Feature quote"
+msgstr ""
+
+#. translators: Pattern description.
+#: patterns/quote-feature.php:1
+msgid "A single large quote on a full width band."
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/quote-feature.php:1 patterns/testimonials-three.php:1
+msgid "quote"
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/quote-feature.php:1
+msgid "pullquote"
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/quote-feature.php:1 patterns/testimonials-three.php:1
+msgid "testimonial"
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/quote-feature.php:1
+msgid "statement"
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/quote-feature.php:1
+msgid "editorial"
 msgstr ""
 
 #: patterns/faq-accordion.php:18
@@ -120,36 +782,320 @@ msgstr ""
 msgid "The theme targets WCAG 2.1 AA. Focus states are always visible, colour pairs meet contrast requirements, and motion respects the reduced-motion setting."
 msgstr ""
 
-#: patterns/features-grid.php:20
-msgid "Everything included"
+#. translators: Pattern title.
+#: patterns/faq-accordion.php:1
+msgid "FAQ accordion"
 msgstr ""
 
-#: patterns/features-grid.php:23
-msgid "A design system, not a template"
+#. translators: Pattern description.
+#: patterns/faq-accordion.php:1
+msgid "A centred heading above four expandable questions."
 msgstr ""
 
-#: patterns/features-grid.php:36
-msgid "Patterns for every section"
+#. translators: Pattern keyword.
+#: patterns/faq-accordion.php:1
+msgid "faq"
 msgstr ""
 
-#: patterns/features-grid.php:39
-msgid "Heroes, features, pricing and full page layouts. Insert one and edit the text — no code required."
+#. translators: Pattern keyword.
+#: patterns/faq-accordion.php:1
+msgid "questions"
 msgstr ""
 
-#: patterns/features-grid.php:51 patterns/stats-band.php:44
-msgid "Style variations"
+#. translators: Pattern keyword.
+#: patterns/faq-accordion.php:1
+msgid "accordion"
 msgstr ""
 
-#: patterns/features-grid.php:54
-msgid "Reskin the entire site in one click. Every pattern adapts because nothing is hard-coded."
+#. translators: Pattern keyword.
+#: patterns/faq-accordion.php:1
+msgid "details"
 msgstr ""
 
-#: patterns/features-grid.php:66
-msgid "Fast by default"
+#. translators: Pattern keyword.
+#: patterns/faq-accordion.php:1
+msgid "support"
 msgstr ""
 
-#: patterns/features-grid.php:69
-msgid "No jQuery, no third-party font requests, and assets that load only when a block is on the page."
+#: patterns/logo-cloud.php:17
+msgid "Trusted by teams everywhere"
+msgstr ""
+
+#. translators: Pattern title.
+#: patterns/logo-cloud.php:1
+msgid "Logo cloud"
+msgstr ""
+
+#. translators: Pattern description.
+#: patterns/logo-cloud.php:1
+msgid "A row of placeholder logo plates under a short line of text."
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/logo-cloud.php:1
+msgid "logos"
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/logo-cloud.php:1
+msgid "clients"
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/logo-cloud.php:1
+msgid "brands"
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/logo-cloud.php:1
+msgid "trusted by"
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/logo-cloud.php:1
+msgid "partners"
+msgstr ""
+
+#. translators: Pattern title.
+#: patterns/page-services.php:1
+msgid "Page: Services"
+msgstr ""
+
+#. translators: Pattern description.
+#: patterns/page-services.php:1
+msgid "A full services page: what you offer, how it works, pricing and common questions."
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/page-services.php:1 patterns/pricing-table.php:1
+msgid "pricing"
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/page-services.php:1 patterns/pricing-table.php:1
+msgid "plans"
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/page-services.php:1
+msgid "offer"
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/page-services.php:1
+msgid "what we do"
+msgstr ""
+
+#: patterns/posts-grid.php:17
+msgid "Latest writing"
+msgstr ""
+
+#. translators: Pattern title.
+#: patterns/posts-grid.php:1
+msgid "Latest posts grid"
+msgstr ""
+
+#. translators: Pattern description.
+#: patterns/posts-grid.php:1
+msgid "Three recent posts with featured image, date and excerpt."
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/posts-grid.php:1
+msgid "posts"
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/posts-grid.php:1
+msgid "blog"
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/posts-grid.php:1
+msgid "articles"
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/posts-grid.php:1
+msgid "news"
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/posts-grid.php:1
+msgid "latest"
+msgstr ""
+
+#: patterns/testimonials-three.php:18
+msgid "Trusted by builders"
+msgstr ""
+
+#: patterns/testimonials-three.php:29
+msgid "\"The first block theme where the checkout actually looked designed out of the box.\""
+msgstr ""
+
+#: patterns/testimonials-three.php:32
+msgid "Priya Sharma — Freelance developer"
+msgstr ""
+
+#: patterns/testimonials-three.php:44
+msgid "\"Eight style variations meant I shipped three client sites from one theme.\""
+msgstr ""
+
+#: patterns/testimonials-three.php:47
+msgid "Marcus Reed — Agency owner"
+msgstr ""
+
+#: patterns/testimonials-three.php:59
+msgid "\"The member directory finally looks like part of the site, not bolted on.\""
+msgstr ""
+
+#: patterns/testimonials-three.php:62
+msgid "Elena Kovac — Community manager"
+msgstr ""
+
+#. translators: Pattern title.
+#: patterns/testimonials-three.php:1
+msgid "Three testimonials"
+msgstr ""
+
+#. translators: Pattern description.
+#: patterns/testimonials-three.php:1
+msgid "Three customer quotes in bordered cards."
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/testimonials-three.php:1
+msgid "review"
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/testimonials-three.php:1
+msgid "social proof"
+msgstr ""
+
+#: patterns/pricing-table.php:20
+msgid "Pricing"
+msgstr ""
+
+#: patterns/pricing-table.php:23
+msgid "Pick the plan that fits"
+msgstr ""
+
+#: patterns/pricing-table.php:36
+msgid "Starter"
+msgstr ""
+
+#: patterns/pricing-table.php:39
+msgid "Free"
+msgstr ""
+
+#: patterns/pricing-table.php:42
+msgid "Everything you need to publish your first site."
+msgstr ""
+
+#: patterns/pricing-table.php:46
+msgid "All block patterns"
+msgstr ""
+
+#: patterns/pricing-table.php:47
+msgid "Every style variation"
+msgstr ""
+
+#: patterns/pricing-table.php:48
+msgid "Community support"
+msgstr ""
+
+#: patterns/pricing-table.php:54 patterns/hero-split.php:35
+msgid "Get started"
+msgstr ""
+
+#: patterns/pricing-table.php:68
+msgid "Most popular"
+msgstr ""
+
+#: patterns/pricing-table.php:71
+msgid "Professional"
+msgstr ""
+
+#: patterns/pricing-table.php:74
+msgid "$49"
+msgstr ""
+
+#: patterns/pricing-table.php:77
+msgid "For freelancers shipping client sites every month."
+msgstr ""
+
+#: patterns/pricing-table.php:81
+msgid "Everything in Starter"
+msgstr ""
+
+#: patterns/pricing-table.php:82
+msgid "Advanced blocks"
+msgstr ""
+
+#: patterns/pricing-table.php:83
+msgid "Starter site library"
+msgstr ""
+
+#: patterns/pricing-table.php:84
+msgid "Priority email support"
+msgstr ""
+
+#: patterns/pricing-table.php:90
+msgid "Choose Professional"
+msgstr ""
+
+#: patterns/pricing-table.php:104
+msgid "Agency"
+msgstr ""
+
+#: patterns/pricing-table.php:107
+msgid "$149"
+msgstr ""
+
+#: patterns/pricing-table.php:110
+msgid "Unlimited sites and a licence your whole team can use."
+msgstr ""
+
+#: patterns/pricing-table.php:114
+msgid "Everything in Professional"
+msgstr ""
+
+#: patterns/pricing-table.php:115
+msgid "Unlimited sites"
+msgstr ""
+
+#: patterns/pricing-table.php:116
+msgid "Team licence"
+msgstr ""
+
+#: patterns/pricing-table.php:122
+msgid "Talk to us"
+msgstr ""
+
+#. translators: Pattern title.
+#: patterns/pricing-table.php:1
+msgid "Pricing table"
+msgstr ""
+
+#. translators: Pattern description.
+#: patterns/pricing-table.php:1
+msgid "Three pricing tiers with the middle plan highlighted."
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/pricing-table.php:1
+msgid "tiers"
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/pricing-table.php:1
+msgid "subscription"
+msgstr ""
+
+#. translators: Pattern keyword.
+#: patterns/pricing-table.php:1
+msgid "compare"
 msgstr ""
 
 #: patterns/hero-split.php:21
@@ -164,50 +1110,102 @@ msgstr ""
 msgid "A complete design system in theme.json, fluid typography, multiple style variations, and swappable header and footer parts. Edit every pixel in the Site Editor."
 msgstr ""
 
-#: patterns/hero-split.php:35
-msgid "Get started"
-msgstr ""
-
 #: patterns/hero-split.php:38
 msgid "View the demo"
 msgstr ""
 
-#: patterns/stats-band.php:24
-msgid "Patterns"
+#. translators: Pattern title.
+#: patterns/hero-split.php:1
+msgid "Hero with split image"
 msgstr ""
 
-#: patterns/stats-band.php:34
-msgid "Custom blocks"
+#. translators: Pattern description.
+#: patterns/hero-split.php:1
+msgid "A two-column hero with an eyebrow, headline, supporting text, two buttons and an image."
 msgstr ""
 
-#: patterns/stats-band.php:54
-msgid "GPL licensed"
+#. translators: Pattern keyword.
+#: patterns/hero-split.php:1
+msgid "hero"
 msgstr ""
 
-#: patterns/testimonials-three.php:18
-msgid "Trusted by builders"
+#. translators: Pattern keyword.
+#: patterns/hero-split.php:1
+msgid "intro"
 msgstr ""
 
-#: patterns/testimonials-three.php:32
-msgid "\"The first block theme where the checkout actually looked designed out of the box.\""
+#. translators: Pattern keyword.
+#: patterns/hero-split.php:1
+msgid "headline"
 msgstr ""
 
-#: patterns/testimonials-three.php:35
-msgid "Priya Sharma — Freelance developer"
+#: inc/block-styles.php:35
+msgid "Card"
 msgstr ""
 
-#: patterns/testimonials-three.php:50
-msgid "\"Eight style variations meant I shipped three client sites from one theme.\""
+#: inc/block-styles.php:43
+msgid "Surface"
 msgstr ""
 
-#: patterns/testimonials-three.php:53
-msgid "Marcus Reed — Agency owner"
+#: inc/block-styles.php:51
+msgid "Rounded"
 msgstr ""
 
-#: patterns/testimonials-three.php:68
-msgid "\"The member directory finally looks like part of the site, not bolted on.\""
+#: inc/block-styles.php:59
+msgid "Editorial"
 msgstr ""
 
-#: patterns/testimonials-three.php:71
-msgid "Elena Kovac — Community manager"
+#: inc/block-styles.php:67
+msgid "Dotted"
 msgstr ""
+
+#: inc/block-styles.php:81
+msgid "Checklist"
+msgstr ""
+
+#: inc/setup.php:100
+msgid "Sidebar"
+msgstr ""
+
+#: inc/setup.php:101
+msgid "Complementary content shown alongside the main column."
+msgstr ""
+
+#: inc/patterns.php:23
+msgid "BlockNext: Hero"
+msgstr ""
+
+#: inc/patterns.php:24
+msgid "BlockNext: Features"
+msgstr ""
+
+#: inc/patterns.php:25
+msgid "BlockNext: Social proof"
+msgstr ""
+
+#: inc/patterns.php:26
+msgid "BlockNext: Call to action"
+msgstr ""
+
+#: inc/patterns.php:27
+msgid "BlockNext: Shop"
+msgstr ""
+
+#: inc/patterns.php:28
+msgid "BlockNext: Community"
+msgstr ""
+
+#: inc/patterns.php:29
+msgid "BlockNext: Full pages"
+msgstr ""
+
+#. translators: Theme theme name of the theme.
+#: style.css
+msgid "BlockNext"
+msgstr ""
+
+#. translators: Theme description of the theme.
+#: style.css
+msgid "A modern Full Site Editing block theme for content, commerce and community. Ships a complete design system in theme.json, fluid typography, multiple style variations, and swappable header and footer parts. Built for WooCommerce, BuddyPress and page builders."
+msgstr ""
+

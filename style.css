@@ -4,11 +4,11 @@ Author: Nitin Patil
 Author URI: https://github.com/nitinpatil544
 Description: A modern Full Site Editing block theme for content, commerce and community. Ships a complete design system in theme.json, fluid typography, multiple style variations, and swappable header and footer parts. Built for WooCommerce, BuddyPress and page builders.
 Requires at least: 6.7
-Tested up to: 6.8
+Tested up to: 7.1
 Requires PHP: 7.4
-Version: 1.3.1
+Version: 1.3.3
 License: GNU General Public License v2 or later
-License URI: http://www.gnu.org/licenses/gpl-2.0.html
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Text Domain: blocknext
 Tags: full-site-editing, block-patterns, style-variations, blog, e-commerce, portfolio, one-column, two-columns, wide-blocks, custom-colors, custom-logo, custom-menu, editor-style, featured-images, rtl-language-support, translation-ready, threaded-comments
 
@@ -585,4 +585,319 @@ BlockNext is distributed under the terms of the GNU GPL v2 or later.
 	display: inline-flex;
 	min-block-size: 2.75rem;
 	padding-inline: 0.25em;
+}
+
+/*
+ * Navigation submenus.
+ * The panel is only styled on the desktop bar; inside the mobile overlay core
+ * already stacks the items, so there we only enlarge the touch targets.
+ * The selector is doubled because core prints its own submenu rules inline,
+ * after this stylesheet.
+ */
+.wp-block-navigation__responsive-container:not(.is-menu-open) .has-child .wp-block-navigation__submenu-container.wp-block-navigation__submenu-container {
+	background-color: var(--wp--preset--color--base);
+	border: 1px solid var(--wp--preset--color--outline);
+	border-radius: var(--wp--custom--radius--medium);
+	box-shadow: var(--wp--preset--shadow--medium);
+	color: var(--wp--preset--color--contrast);
+	min-inline-size: 14rem;
+	padding: var(--wp--preset--spacing--20);
+}
+
+.wp-block-navigation .wp-block-navigation__submenu-container .wp-block-navigation-item__content {
+	align-items: center;
+	border-radius: var(--wp--custom--radius--small);
+	box-sizing: border-box;
+	display: flex;
+	font-size: var(--wp--preset--font-size--small);
+	font-weight: 500;
+	min-block-size: 2.75rem;
+	padding-block: 0.5em;
+	padding-inline: var(--wp--preset--spacing--30);
+}
+
+.wp-block-navigation .wp-block-navigation__submenu-container .wp-block-navigation-item__content:hover,
+.wp-block-navigation .wp-block-navigation__submenu-container .wp-block-navigation-item__content:focus-visible {
+	background-color: var(--wp--preset--color--base-alt);
+	color: var(--wp--preset--color--primary-dark);
+}
+
+/* Inside a clipped panel an outside focus ring would be cut off, so draw it inward. */
+.wp-block-navigation .wp-block-navigation__submenu-container .wp-block-navigation-item__content:focus-visible {
+	outline-offset: -2px;
+}
+
+.wp-block-navigation .wp-block-navigation__submenu-container .current-menu-item > .wp-block-navigation-item__content {
+	background-color: var(--wp--preset--color--base-alt);
+	font-weight: 600;
+}
+
+/* The chevron turns over while its submenu is open. */
+.wp-block-navigation__submenu-icon svg {
+	transition: transform var(--blocknext-transition);
+}
+
+.wp-block-navigation__submenu-icon[aria-expanded="true"] svg,
+.wp-block-navigation .has-child:hover > .wp-block-navigation__submenu-icon svg,
+.wp-block-navigation .has-child:focus-within > .wp-block-navigation__submenu-icon svg {
+	transform: rotate(180deg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.wp-block-navigation__submenu-icon svg {
+		transition: none;
+	}
+}
+
+/* --------------------------------------------------------------------------
+ * My Account (logged in).
+ *
+ * WooCommerce floats the navigation (30%) and the content (68%) and sets its
+ * own link, table and button styles. Here they become a two-column grid that
+ * lines up with the page title, a proper vertical nav with an active state,
+ * and a bordered content panel. Selectors are doubled where WooCommerce's own
+ * stylesheet would otherwise win, because it can load after this one.
+ * ----------------------------------------------------------------------- */
+.logged-in.woocommerce-account .wp-block-group:has(> .wp-block-post-title),
+.logged-in.woocommerce-account .wp-block-post-title.wp-block-post-title {
+	max-inline-size: var(--wp--style--global--wide-size);
+}
+
+.woocommerce-account .woocommerce:has(> .woocommerce-MyAccount-navigation) {
+	align-items: start;
+	column-gap: var(--wp--preset--spacing--60);
+	display: grid;
+	grid-template-columns: minmax(12rem, 16rem) minmax(0, 1fr);
+	margin-inline: auto;
+	max-inline-size: var(--wp--style--global--wide-size);
+	row-gap: var(--wp--preset--spacing--50);
+}
+
+/* WooCommerce's clearfix pseudo-elements would each take a grid cell. */
+.woocommerce-account .woocommerce:has(> .woocommerce-MyAccount-navigation)::before,
+.woocommerce-account .woocommerce:has(> .woocommerce-MyAccount-navigation)::after {
+	display: none;
+}
+
+.woocommerce-account .woocommerce-MyAccount-navigation.woocommerce-MyAccount-navigation,
+.woocommerce-account .woocommerce-MyAccount-content.woocommerce-MyAccount-content {
+	float: none;
+	inline-size: auto;
+	min-inline-size: 0;
+}
+
+.woocommerce-MyAccount-navigation ul {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.woocommerce-account .woocommerce-MyAccount-navigation.woocommerce-MyAccount-navigation li {
+	margin: 0;
+	padding: 0;
+}
+
+.woocommerce-account .woocommerce-MyAccount-navigation.woocommerce-MyAccount-navigation li a {
+	align-items: center;
+	border-radius: var(--wp--custom--radius--small);
+	box-sizing: border-box;
+	color: var(--wp--preset--color--contrast);
+	display: flex;
+	font-weight: 500;
+	min-block-size: 2.75rem;
+	padding-inline: var(--wp--preset--spacing--30);
+	text-decoration: none;
+}
+
+.woocommerce-account .woocommerce-MyAccount-navigation.woocommerce-MyAccount-navigation li a:hover,
+.woocommerce-account .woocommerce-MyAccount-navigation.woocommerce-MyAccount-navigation li a:focus-visible {
+	background-color: var(--wp--preset--color--base-alt);
+	color: var(--wp--preset--color--primary-dark);
+}
+
+/* aria-current is set by WooCommerce on the active link, so the state is not colour alone. */
+.woocommerce-account .woocommerce-MyAccount-navigation.woocommerce-MyAccount-navigation li.is-active a {
+	background-color: var(--wp--preset--color--surface);
+	color: var(--wp--preset--color--primary-dark);
+	font-weight: 700;
+}
+
+.woocommerce-MyAccount-navigation-link--customer-logout {
+	border-block-start: 1px solid var(--wp--preset--color--outline);
+	margin-block-start: var(--wp--preset--spacing--20);
+	padding-block-start: var(--wp--preset--spacing--20);
+}
+
+.woocommerce-account .woocommerce-MyAccount-content.woocommerce-MyAccount-content {
+	border: 1px solid var(--wp--preset--color--outline);
+	border-radius: var(--wp--custom--radius--large);
+	padding: var(--wp--preset--spacing--50);
+}
+
+.woocommerce-MyAccount-content > :first-child {
+	margin-block-start: 0;
+}
+
+.woocommerce-MyAccount-content > :last-child {
+	margin-block-end: 0;
+}
+
+/* Tables: orders, downloads. */
+.woocommerce-account .woocommerce table.shop_table.shop_table {
+	border: 0;
+	border-collapse: collapse;
+	border-radius: 0;
+	inline-size: 100%;
+}
+
+.woocommerce-account .woocommerce table.shop_table th,
+.woocommerce-account .woocommerce table.shop_table td {
+	border: 0;
+	border-block-end: 1px solid var(--wp--preset--color--outline);
+	padding: var(--wp--preset--spacing--30) var(--wp--preset--spacing--20);
+	text-align: start;
+}
+
+.woocommerce-account .woocommerce table.shop_table th {
+	color: var(--wp--preset--color--contrast-soft);
+	font-size: var(--wp--preset--font-size--x-small);
+	font-weight: 600;
+	letter-spacing: 0.06em;
+	text-transform: uppercase;
+}
+
+/* Forms: account details, addresses. Selects keep the shared rule above. */
+.woocommerce-account .woocommerce form .form-row label {
+	font-size: var(--wp--preset--font-size--small);
+	font-weight: 600;
+	line-height: 1.5;
+}
+
+.woocommerce-account .woocommerce form .form-row input.input-text,
+.woocommerce-account .woocommerce form .form-row textarea {
+	background-color: var(--wp--preset--color--base);
+	border: 1px solid var(--wp--preset--color--contrast-soft);
+	border-color: color-mix(in srgb, var(--wp--preset--color--contrast) 52%, var(--wp--preset--color--base));
+	border-radius: var(--wp--custom--radius--small);
+	box-sizing: border-box;
+	color: var(--wp--preset--color--contrast);
+	font-family: inherit;
+	font-size: var(--wp--preset--font-size--small);
+	inline-size: 100%;
+	min-block-size: 2.75rem;
+	padding: 0.5em var(--wp--preset--spacing--30);
+}
+
+/* Buttons share the look of the theme's own buttons. */
+.woocommerce-account .woocommerce a.button,
+.woocommerce-account .woocommerce button.button,
+.woocommerce-account .woocommerce .woocommerce-Button {
+	align-items: center;
+	background-color: var(--wp--preset--color--primary);
+	border: 0;
+	border-radius: var(--wp--custom--radius--pill);
+	color: var(--wp--preset--color--base);
+	display: inline-flex;
+	font-size: var(--wp--preset--font-size--small);
+	font-weight: 600;
+	min-block-size: 2.75rem;
+	padding-inline: var(--wp--preset--spacing--50);
+	text-decoration: none;
+}
+
+.woocommerce-account .woocommerce a.button:hover,
+.woocommerce-account .woocommerce button.button:hover,
+.woocommerce-account .woocommerce .woocommerce-Button:hover {
+	background-color: var(--wp--preset--color--primary-dark);
+	color: var(--wp--preset--color--base);
+}
+
+@media (max-width: 48rem) {
+	.woocommerce-account .woocommerce:has(> .woocommerce-MyAccount-navigation) {
+		grid-template-columns: minmax(0, 1fr);
+	}
+
+	/* The nav becomes a wrapping row of pills above the content. */
+	.woocommerce-MyAccount-navigation ul {
+		display: flex;
+		flex-wrap: wrap;
+		gap: var(--wp--preset--spacing--20);
+	}
+
+	.woocommerce-MyAccount-navigation-link--customer-logout {
+		border-block-start: 0;
+		margin-block-start: 0;
+		padding-block-start: 0;
+	}
+}
+
+/* --------------------------------------------------------------------------
+ * Details (accordion).
+ *
+ * The whole summary row is the click target, the native triangle is replaced
+ * by a chevron that turns when the panel is open, and where the browser can
+ * animate it the panel opens smoothly. Without that support it simply opens.
+ * ----------------------------------------------------------------------- */
+.wp-block-details summary {
+	align-items: center;
+	cursor: pointer;
+	display: flex;
+	font-size: var(--wp--preset--font-size--medium);
+	font-weight: 600;
+	gap: var(--wp--preset--spacing--30);
+	justify-content: space-between;
+	list-style: none;
+	min-block-size: 2.75rem;
+}
+
+.wp-block-details summary::-webkit-details-marker {
+	display: none;
+}
+
+.wp-block-details summary::after {
+	background-color: currentColor;
+	block-size: 0.5rem;
+	content: "";
+	flex: none;
+	inline-size: 0.75rem;
+	mask: var(--blocknext-chevron) center / contain no-repeat;
+	-webkit-mask: var(--blocknext-chevron) center / contain no-repeat;
+}
+
+.wp-block-details summary:hover {
+	color: var(--wp--preset--color--primary);
+}
+
+.wp-block-details[open] > summary::after {
+	transform: rotate(180deg);
+}
+
+.wp-block-details[open] > summary {
+	margin-block-end: var(--wp--preset--spacing--20);
+}
+
+.wp-block-details > :not(summary):last-child {
+	margin-block-end: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+	.wp-block-details summary::after {
+		transition: transform var(--blocknext-transition);
+	}
+
+	@supports selector(::details-content) {
+		.wp-block-details {
+			interpolate-size: allow-keywords;
+		}
+
+		.wp-block-details::details-content {
+			block-size: 0;
+			overflow: clip;
+			transition: block-size var(--blocknext-transition), content-visibility var(--blocknext-transition) allow-discrete;
+		}
+
+		.wp-block-details[open]::details-content {
+			block-size: auto;
+		}
+	}
 }

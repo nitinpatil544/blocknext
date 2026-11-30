@@ -12,6 +12,8 @@ defined( 'ABSPATH' ) || exit;
  * Enqueue front-end styles.
  *
  * Block themes do not load style.css automatically, so it is enqueued here.
+ * The parent's file is addressed directly: get_stylesheet_uri() would point at
+ * a child theme's stylesheet and the parent's rules would never load.
  *
  * @since 1.0.0
  * @return void
@@ -19,7 +21,7 @@ defined( 'ABSPATH' ) || exit;
 function blocknext_enqueue_styles() {
 	wp_enqueue_style(
 		'blocknext-style',
-		get_stylesheet_uri(),
+		BLOCKNEXT_URI . '/style.css',
 		array(),
 		BLOCKNEXT_VERSION
 	);

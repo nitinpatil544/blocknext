@@ -102,6 +102,7 @@ other scripts fall back to the system font stack declared in theme.json.
 == Changelog ==
 
 = 1.3.4 =
+* New screenshot: a real capture of the landing page starter in the default style.
 * Mobile menu: left-aligned full-screen list with large rows, divided items, indented submenu, 44px open and close buttons and safe-area padding.
 * Compact header button on phones.
 

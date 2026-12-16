@@ -1,0 +1,11 @@
+/* ==========================================================================
+ * bbPress
+ *
+ * Loaded only on bbPress screens and on content with a bbPress shortcode
+ * (see inc/bbpress.php), and always after bbPress's own stylesheet.
+ *
+ * The rules layer on top of bbPress's markup. Nothing is hidden or removed,
+ * and every value is a theme.json preset so all style variations follow.
+ * Selectors are scoped with #bbpress-forums (and .bbp-login-form for the
+ * login and register forms) because bbPress styles everything under that ID.
+ * ========================================================================== */

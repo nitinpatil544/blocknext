@@ -34,3 +34,4 @@ require_once BLOCKNEXT_DIR . '/inc/enqueue.php';
 require_once BLOCKNEXT_DIR . '/inc/block-styles.php';
 require_once BLOCKNEXT_DIR . '/inc/patterns.php';
 require_once BLOCKNEXT_DIR . '/inc/template-functions.php';
+require_once BLOCKNEXT_DIR . '/inc/bbpress.php';

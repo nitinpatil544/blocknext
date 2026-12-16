@@ -9,3 +9,256 @@
  * Selectors are scoped with #bbpress-forums (and .bbp-login-form for the
  * login and register forms) because bbPress styles everything under that ID.
  * ========================================================================== */
+
+/* --------------------------------------------------------------------------
+ * Wrapper.
+ *
+ * bbPress clips the wrapper with overflow: hidden. That also clips the focus
+ * ring of anything near its edge, so floats are contained with flow-root
+ * instead.
+ * -------------------------------------------------------------------------- */
+#bbpress-forums {
+	display: flow-root;
+	overflow: visible;
+	font-size: inherit;
+}
+
+/* --------------------------------------------------------------------------
+ * Forum and topic lists.
+ *
+ * bbPress builds these as nested lists floated into columns. Each row becomes
+ * a grid: title first, then the counts, then the last post. The panel has a
+ * border and radius like the theme's other cards; the header row carries the
+ * top corners, the last row the bottom ones, so nothing needs overflow:
+ * hidden.
+ * -------------------------------------------------------------------------- */
+#bbpress-forums ul.bbp-forums,
+#bbpress-forums ul.bbp-topics {
+	overflow: visible;
+	margin-block: 0 var(--wp--preset--spacing--50);
+	border: 1px solid var(--wp--preset--color--outline);
+	border-radius: var(--wp--custom--radius--large);
+	background-color: var(--wp--preset--color--base);
+	font-size: var(--wp--preset--font-size--small);
+}
+
+#bbpress-forums ul.bbp-forums li.bbp-header,
+#bbpress-forums ul.bbp-topics li.bbp-header {
+	padding: var(--wp--preset--spacing--30) var(--wp--preset--spacing--40);
+	border-block-start: 0;
+	border-start-start-radius: calc(var(--wp--custom--radius--large) - 1px);
+	border-start-end-radius: calc(var(--wp--custom--radius--large) - 1px);
+	background-color: var(--wp--preset--color--base-alt);
+	color: var(--wp--preset--color--contrast-soft);
+	font-size: var(--wp--preset--font-size--x-small);
+	font-weight: 600;
+	text-align: start;
+}
+
+/* Grid columns: title, two counts, last post. */
+#bbpress-forums ul.bbp-forums ul.forum-titles,
+#bbpress-forums ul.bbp-topics ul.forum-titles,
+#bbpress-forums ul.bbp-forums li.bbp-body ul.forum,
+#bbpress-forums ul.bbp-topics li.bbp-body ul.topic {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) 4.5rem 4.5rem 10rem;
+	gap: var(--wp--preset--spacing--30);
+	align-items: center;
+	margin: 0;
+	list-style: none;
+}
+
+/* Undo bbPress's floated column widths. */
+#bbpress-forums ul.bbp-forums ul.forum-titles > li,
+#bbpress-forums ul.bbp-topics ul.forum-titles > li,
+#bbpress-forums ul.bbp-forums li.bbp-body ul.forum > li,
+#bbpress-forums ul.bbp-topics li.bbp-body ul.topic > li {
+	float: none;
+	inline-size: auto;
+	margin: 0;
+	padding: 0;
+	text-align: center;
+}
+
+#bbpress-forums ul.bbp-forums ul.forum-titles > li.bbp-forum-info,
+#bbpress-forums ul.bbp-topics ul.forum-titles > li.bbp-topic-title,
+#bbpress-forums ul.bbp-forums li.bbp-body ul.forum > li.bbp-forum-info,
+#bbpress-forums ul.bbp-topics li.bbp-body ul.topic > li.bbp-topic-title {
+	text-align: start;
+}
+
+/* Rows. */
+#bbpress-forums ul.bbp-forums li.bbp-body ul.forum,
+#bbpress-forums ul.bbp-topics li.bbp-body ul.topic {
+	overflow: visible;
+	padding: var(--wp--preset--spacing--40);
+	border-block-start: 1px solid var(--wp--preset--color--outline);
+	border-inline-start: 0.25rem solid transparent;
+	background-color: var(--wp--preset--color--base);
+	color: var(--wp--preset--color--contrast);
+}
+
+#bbpress-forums ul.bbp-forums li.bbp-body > ul:last-child,
+#bbpress-forums ul.bbp-topics li.bbp-body > ul:last-child {
+	border-end-start-radius: calc(var(--wp--custom--radius--large) - 1px);
+	border-end-end-radius: calc(var(--wp--custom--radius--large) - 1px);
+}
+
+@media (hover: hover) {
+
+	#bbpress-forums ul.bbp-forums li.bbp-body ul.forum:hover,
+	#bbpress-forums ul.bbp-topics li.bbp-body ul.topic:hover {
+		background-color: var(--wp--preset--color--base-alt);
+	}
+}
+
+/* The footer row is an empty grey bar in bbPress. */
+#bbpress-forums ul.bbp-forums li.bbp-footer,
+#bbpress-forums ul.bbp-topics li.bbp-footer {
+	padding: 0;
+	border: 0;
+	background: none;
+}
+
+#bbpress-forums ul.bbp-forums li.bbp-footer p,
+#bbpress-forums ul.bbp-topics li.bbp-footer p {
+	font-size: 0;
+}
+
+/* Titles. */
+#bbpress-forums ul.bbp-forums a.bbp-forum-title,
+#bbpress-forums ul.bbp-topics a.bbp-topic-permalink {
+	color: var(--wp--preset--color--contrast);
+	font-size: var(--wp--preset--font-size--medium);
+	font-weight: 600;
+	text-decoration: none;
+}
+
+#bbpress-forums ul.bbp-forums a.bbp-forum-title:hover,
+#bbpress-forums ul.bbp-topics a.bbp-topic-permalink:hover {
+	color: var(--wp--preset--color--primary-dark);
+	text-decoration: underline;
+}
+
+/* Descriptions, sub-forums and "started by" lines. */
+#bbpress-forums ul.bbp-forums div.bbp-forum-content,
+#bbpress-forums ul.bbp-forums .bbp-forums-list,
+#bbpress-forums ul.bbp-topics p.bbp-topic-meta {
+	margin: var(--wp--preset--spacing--20) 0 0;
+	padding: 0;
+	border: 0;
+	color: var(--wp--preset--color--contrast-soft);
+	font-size: var(--wp--preset--font-size--small);
+}
+
+#bbpress-forums ul.bbp-forums .bbp-forums-list .bbp-forum {
+	font-size: inherit;
+}
+
+/* Counts and last-post columns. */
+#bbpress-forums ul.bbp-forums li.bbp-body li.bbp-forum-topic-count,
+#bbpress-forums ul.bbp-forums li.bbp-body li.bbp-forum-reply-count,
+#bbpress-forums ul.bbp-topics li.bbp-body li.bbp-topic-voice-count,
+#bbpress-forums ul.bbp-topics li.bbp-body li.bbp-topic-reply-count {
+	font-variant-numeric: tabular-nums;
+	font-weight: 600;
+}
+
+#bbpress-forums ul.bbp-forums li.bbp-body li.bbp-forum-freshness,
+#bbpress-forums ul.bbp-topics li.bbp-body li.bbp-topic-freshness {
+	color: var(--wp--preset--color--contrast-soft);
+	font-size: var(--wp--preset--font-size--x-small);
+	line-height: 1.4;
+}
+
+#bbpress-forums ul.bbp-forums li.bbp-body li.bbp-forum-freshness a,
+#bbpress-forums ul.bbp-topics li.bbp-body li.bbp-topic-freshness a {
+	color: inherit;
+}
+
+#bbpress-forums ul.bbp-forums img.avatar,
+#bbpress-forums ul.bbp-topics img.avatar {
+	border: 0;
+	border-radius: var(--wp--custom--radius--pill);
+	vertical-align: middle;
+}
+
+/* --------------------------------------------------------------------------
+ * Row states.
+ *
+ * bbPress prints no text for these states, only classes, so the cue is
+ * visual: sticky rows get a tint and a primary bar, closed rows get muted
+ * text and a grey bar. The bar sits in the row's start border, so every row
+ * keeps the same alignment.
+ * -------------------------------------------------------------------------- */
+#bbpress-forums ul.bbp-topics li.bbp-body ul.sticky,
+#bbpress-forums ul.bbp-topics li.bbp-body ul.super-sticky {
+	border-inline-start-color: var(--wp--preset--color--primary);
+}
+
+/*
+ * bbPress sets the sticky background and font size with !important, so these
+ * two declarations must too. It is the only place the theme does.
+ */
+#bbpress-forums ul.bbp-topics li.bbp-body ul.sticky,
+#bbpress-forums ul.bbp-topics li.bbp-body ul.super-sticky {
+	background-color: var(--wp--preset--color--surface) !important;
+	font-size: inherit !important;
+}
+
+#bbpress-forums ul.bbp-topics li.bbp-body ul.status-closed,
+#bbpress-forums ul.bbp-topics li.bbp-body ul.status-closed a,
+#bbpress-forums ul.bbp-topics li.bbp-body ul.status-closed .bbp-topic-meta {
+	color: var(--wp--preset--color--contrast-soft);
+}
+
+#bbpress-forums ul.bbp-topics li.bbp-body ul.status-closed {
+	border-inline-start-color: var(--wp--preset--color--contrast-soft);
+}
+
+/* Moderation states, visible to moderators only. */
+#bbpress-forums ul.bbp-topics li.bbp-body ul.status-pending,
+#bbpress-forums ul.bbp-forums li.bbp-body ul.status-pending {
+	background-color: var(--wp--preset--color--base-alt);
+	background-color: color-mix(in srgb, var(--wp--preset--color--accent) 14%, var(--wp--preset--color--base));
+}
+
+#bbpress-forums ul.bbp-topics li.bbp-body ul.status-spam,
+#bbpress-forums ul.bbp-topics li.bbp-body ul.status-trash {
+	background-color: var(--wp--preset--color--base-alt);
+	background-color: color-mix(in srgb, var(--wp--preset--color--danger) 10%, var(--wp--preset--color--base));
+}
+
+/* --------------------------------------------------------------------------
+ * Small screens.
+ *
+ * The header row stays so the numbers keep their labels. Only the voice
+ * count is dropped, to give the title room.
+ * -------------------------------------------------------------------------- */
+@media (max-width: 37.5rem) {
+
+	#bbpress-forums ul.bbp-forums ul.forum-titles,
+	#bbpress-forums ul.bbp-forums li.bbp-body ul.forum {
+		grid-template-columns: minmax(0, 1fr) 3rem 5.5rem;
+	}
+
+	#bbpress-forums ul.bbp-forums li.bbp-forum-topic-count {
+		display: none;
+	}
+
+	#bbpress-forums ul.bbp-topics ul.forum-titles,
+	#bbpress-forums ul.bbp-topics li.bbp-body ul.topic {
+		grid-template-columns: minmax(0, 1fr) 3rem 5.5rem;
+	}
+
+	#bbpress-forums ul.bbp-topics li.bbp-topic-voice-count {
+		display: none;
+	}
+
+	#bbpress-forums ul.bbp-forums li.bbp-header,
+	#bbpress-forums ul.bbp-topics li.bbp-header,
+	#bbpress-forums ul.bbp-forums li.bbp-body ul.forum,
+	#bbpress-forums ul.bbp-topics li.bbp-body ul.topic {
+		padding-inline: var(--wp--preset--spacing--30);
+	}
+}

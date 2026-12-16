@@ -610,7 +610,7 @@
 
 :is(#bbpress-forums, .bbp-login-form, .bbp-search-form) :is(input[type="text"], input[type="password"], input[type="email"], input[type="url"], input[type="search"], textarea, select) {
 	background-color: var(--wp--preset--color--base);
-	border: 1px solid var(--wp--preset--color--outline);
+	border: 1px solid var(--wp--preset--color--contrast-soft);
 	border-radius: var(--wp--custom--radius--medium);
 	box-sizing: border-box;
 	color: var(--wp--preset--color--contrast);
@@ -623,7 +623,7 @@
 }
 
 :is(#bbpress-forums, .bbp-login-form, .bbp-search-form) :is(input[type="text"], input[type="password"], input[type="email"], input[type="url"], input[type="search"], textarea, select):hover {
-	border-color: var(--wp--preset--color--contrast-soft);
+	border-color: var(--wp--preset--color--contrast);
 }
 
 :is(#bbpress-forums, .bbp-login-form) :is(input[type="checkbox"], input[type="radio"]) {
@@ -732,6 +732,32 @@
 	flex-wrap: wrap;
 	float: none;
 	gap: var(--wp--preset--spacing--30);
+}
+
+/* --------------------------------------------------------------------------
+ * Search form.
+ *
+ * bbPress floats it right, which pulls it over the breadcrumb and against the
+ * table below. It becomes its own row instead.
+ * -------------------------------------------------------------------------- */
+#bbpress-forums div.bbp-search-form,
+.bbp-search-form {
+	float: none;
+	margin: 0 0 var(--wp--preset--spacing--40);
+}
+
+.bbp-search-form form > div {
+	align-items: center;
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--wp--preset--spacing--20);
+	justify-content: flex-end;
+}
+
+.bbp-search-form :is(input[type="text"], input[type="search"]) {
+	flex: 0 1 18rem;
+	inline-size: auto;
+	min-inline-size: 0;
 }
 
 /* --------------------------------------------------------------------------

@@ -39,13 +39,13 @@
 				<p class="has-xx-large-font-size" style="margin-bottom:0;font-weight:700;letter-spacing:-0.02em"><?php esc_html_e( 'Free', 'blocknext' ); ?></p>
 				<!-- /wp:paragraph -->
 				<!-- wp:paragraph {"textColor":"contrast-soft","fontSize":"small"} -->
-				<p class="has-contrast-soft-color has-text-color has-small-font-size"><?php esc_html_e( 'Everything you need to publish your first site.', 'blocknext' ); ?></p>
+				<p class="has-contrast-soft-color has-text-color has-small-font-size"><?php esc_html_e( 'Describe who this plan is for.', 'blocknext' ); ?></p>
 				<!-- /wp:paragraph -->
 				<!-- wp:list {"className":"is-style-blocknext-checklist","fontSize":"small"} -->
 				<ul class="wp-block-list is-style-blocknext-checklist has-small-font-size">
-					<!-- wp:list-item --><li><?php esc_html_e( 'All block patterns', 'blocknext' ); ?></li><!-- /wp:list-item -->
-					<!-- wp:list-item --><li><?php esc_html_e( 'Every style variation', 'blocknext' ); ?></li><!-- /wp:list-item -->
-					<!-- wp:list-item --><li><?php esc_html_e( 'Community support', 'blocknext' ); ?></li><!-- /wp:list-item -->
+					<!-- wp:list-item --><li><?php esc_html_e( 'First feature', 'blocknext' ); ?></li><!-- /wp:list-item -->
+					<!-- wp:list-item --><li><?php esc_html_e( 'Second feature', 'blocknext' ); ?></li><!-- /wp:list-item -->
+					<!-- wp:list-item --><li><?php esc_html_e( 'Third feature', 'blocknext' ); ?></li><!-- /wp:list-item -->
 				</ul>
 				<!-- /wp:list -->
 				<!-- wp:buttons {"style":{"spacing":{"margin":{"top":"var:preset|spacing|40"}}}} -->
@@ -74,14 +74,14 @@
 				<p class="has-xx-large-font-size" style="margin-bottom:0;font-weight:700;letter-spacing:-0.02em"><?php esc_html_e( '$49', 'blocknext' ); ?></p>
 				<!-- /wp:paragraph -->
 				<!-- wp:paragraph {"textColor":"contrast-soft","fontSize":"small"} -->
-				<p class="has-contrast-soft-color has-text-color has-small-font-size"><?php esc_html_e( 'For freelancers shipping client sites every month.', 'blocknext' ); ?></p>
+				<p class="has-contrast-soft-color has-text-color has-small-font-size"><?php esc_html_e( 'Describe who this plan is for.', 'blocknext' ); ?></p>
 				<!-- /wp:paragraph -->
 				<!-- wp:list {"className":"is-style-blocknext-checklist","fontSize":"small"} -->
 				<ul class="wp-block-list is-style-blocknext-checklist has-small-font-size">
 					<!-- wp:list-item --><li><?php esc_html_e( 'Everything in Starter', 'blocknext' ); ?></li><!-- /wp:list-item -->
-					<!-- wp:list-item --><li><?php esc_html_e( 'Advanced blocks', 'blocknext' ); ?></li><!-- /wp:list-item -->
-					<!-- wp:list-item --><li><?php esc_html_e( 'Starter site library', 'blocknext' ); ?></li><!-- /wp:list-item -->
-					<!-- wp:list-item --><li><?php esc_html_e( 'Priority email support', 'blocknext' ); ?></li><!-- /wp:list-item -->
+					<!-- wp:list-item --><li><?php esc_html_e( 'Another feature', 'blocknext' ); ?></li><!-- /wp:list-item -->
+					<!-- wp:list-item --><li><?php esc_html_e( 'One more feature', 'blocknext' ); ?></li><!-- /wp:list-item -->
+					<!-- wp:list-item --><li><?php esc_html_e( 'A last feature', 'blocknext' ); ?></li><!-- /wp:list-item -->
 				</ul>
 				<!-- /wp:list -->
 				<!-- wp:buttons {"style":{"spacing":{"margin":{"top":"var:preset|spacing|40"}}}} -->
@@ -107,13 +107,13 @@
 				<p class="has-xx-large-font-size" style="margin-bottom:0;font-weight:700;letter-spacing:-0.02em"><?php esc_html_e( '$149', 'blocknext' ); ?></p>
 				<!-- /wp:paragraph -->
 				<!-- wp:paragraph {"textColor":"contrast-soft","fontSize":"small"} -->
-				<p class="has-contrast-soft-color has-text-color has-small-font-size"><?php esc_html_e( 'Unlimited sites and a licence your whole team can use.', 'blocknext' ); ?></p>
+				<p class="has-contrast-soft-color has-text-color has-small-font-size"><?php esc_html_e( 'Describe who this plan is for.', 'blocknext' ); ?></p>
 				<!-- /wp:paragraph -->
 				<!-- wp:list {"className":"is-style-blocknext-checklist","fontSize":"small"} -->
 				<ul class="wp-block-list is-style-blocknext-checklist has-small-font-size">
 					<!-- wp:list-item --><li><?php esc_html_e( 'Everything in Professional', 'blocknext' ); ?></li><!-- /wp:list-item -->
-					<!-- wp:list-item --><li><?php esc_html_e( 'Unlimited sites', 'blocknext' ); ?></li><!-- /wp:list-item -->
-					<!-- wp:list-item --><li><?php esc_html_e( 'Team licence', 'blocknext' ); ?></li><!-- /wp:list-item -->
+					<!-- wp:list-item --><li><?php esc_html_e( 'Another feature', 'blocknext' ); ?></li><!-- /wp:list-item -->
+					<!-- wp:list-item --><li><?php esc_html_e( 'One more feature', 'blocknext' ); ?></li><!-- /wp:list-item -->
 				</ul>
 				<!-- /wp:list -->
 				<!-- wp:buttons {"style":{"spacing":{"margin":{"top":"var:preset|spacing|40"}}}} -->

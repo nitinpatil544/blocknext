@@ -2,14 +2,14 @@
 
 Contributors: nitinp544
 Requires at least: 6.7
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GNU General Public License v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
-Tags: full-site-editing, block-patterns, style-variations, blog, e-commerce, portfolio, one-column, two-columns, wide-blocks, custom-colors, custom-logo, custom-menu, editor-style, featured-images, rtl-language-support, translation-ready, threaded-comments
+Tags: full-site-editing, block-patterns, style-variations, blog, e-commerce, portfolio, one-column, wide-blocks, custom-colors, custom-logo, custom-menu, editor-style, featured-images, rtl-language-support, translation-ready, threaded-comments
 
-A modern Full Site Editing block theme for content, commerce and community.
+A modern Full Site Editing block theme for content and commerce.
 
 == Description ==
 
@@ -49,13 +49,10 @@ No. The theme is fully functional on its own.
 Go to Appearance > Editor > Styles. Every value comes from theme.json presets, so changes
 apply consistently across the whole site.
 
-= Does it support WooCommerce and BuddyPress? =
+= Does it support WooCommerce? =
 
-WooCommerce: yes. The theme declares support and styles product cards, selects, the quantity
-stepper and the sale badge with the same presets as the rest of the site.
-
-BuddyPress and bbPress pages use the standard blocks and the same design system. No
-BuddyPress-specific styles ship yet.
+Yes. The theme declares support and styles product cards, selects, the quantity stepper and
+the sale badge with the same presets as the rest of the site.
 
 = How do I add the page starters? =
 
@@ -100,6 +97,13 @@ Only the Latin subset is bundled, to keep the download small. Sites written in
 other scripts fall back to the system font stack declared in theme.json.
 
 == Changelog ==
+
+= 1.0.1 =
+* Footer and home page now show the site's own tagline and title instead of fixed text.
+* Pattern text is neutral placeholder text that tells you what to write.
+* Removed the licence line from the footer.
+* Removed the unused sidebar template part area and an unused function.
+* Corrected the theme description and tags. Tested up to WordPress 7.2.
 
 = 1.0.0 =
 * Initial release.

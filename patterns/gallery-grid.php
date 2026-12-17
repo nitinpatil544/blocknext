@@ -11,12 +11,12 @@
  */
 
 $blocknext_projects = array(
-	array( __( 'Harbour Coffee', 'blocknext' ), __( 'Brand and storefront', 'blocknext' ) ),
-	array( __( 'Field Notes', 'blocknext' ), __( 'Editorial site', 'blocknext' ) ),
-	array( __( 'Northwind', 'blocknext' ), __( 'Product launch', 'blocknext' ) ),
-	array( __( 'Studio Vale', 'blocknext' ), __( 'Portfolio', 'blocknext' ) ),
-	array( __( 'Trellis', 'blocknext' ), __( 'Membership site', 'blocknext' ) ),
-	array( __( 'Orchard', 'blocknext' ), __( 'Online shop', 'blocknext' ) ),
+	array( __( 'Project name', 'blocknext' ), __( 'Type of work', 'blocknext' ) ),
+	array( __( 'Project name', 'blocknext' ), __( 'Type of work', 'blocknext' ) ),
+	array( __( 'Project name', 'blocknext' ), __( 'Type of work', 'blocknext' ) ),
+	array( __( 'Project name', 'blocknext' ), __( 'Type of work', 'blocknext' ) ),
+	array( __( 'Project name', 'blocknext' ), __( 'Type of work', 'blocknext' ) ),
+	array( __( 'Project name', 'blocknext' ), __( 'Type of work', 'blocknext' ) ),
 );
 ?>
 <!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|70"}}},"layout":{"type":"constrained"}} -->

@@ -29,32 +29,6 @@ function blocknext_body_classes( array $classes ) {
 add_filter( 'body_class', 'blocknext_body_classes' );
 
 /**
- * Estimated reading time for the current post.
- *
- * @since 1.0.0
- * @param int|WP_Post|null $post Optional post to measure.
- * @return int Reading time in minutes, minimum 1.
- */
-function blocknext_reading_time( $post = null ) {
-	$post = get_post( $post );
-
-	if ( ! $post instanceof WP_Post ) {
-		return 1;
-	}
-
-	/*
-	 * preg_match_all() with \p{L} counts words in every script.
-	 * str_word_count() only sees ASCII, so Hindi, Japanese, Chinese, Arabic,
-	 * Thai and Russian posts would all report zero words.
-	 */
-	$text    = wp_strip_all_tags( strip_shortcodes( $post->post_content ) );
-	$words   = (int) preg_match_all( '/[\p{L}\p{N}]+/u', $text );
-	$minutes = (int) ceil( $words / 200 );
-
-	return max( 1, $minutes );
-}
-
-/**
  * Render the comment form's reply title as an h2.
  *
  * WordPress defaults to an h3, which skips a level on a post page: the post

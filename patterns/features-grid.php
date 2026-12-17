@@ -17,10 +17,10 @@
 	<!-- wp:group {"style":{"spacing":{"margin":{"bottom":"var:preset|spacing|60"}}},"layout":{"type":"constrained"}} -->
 	<div class="wp-block-group" style="margin-bottom:var(--wp--preset--spacing--60)">
 		<!-- wp:paragraph {"align":"center","textColor":"primary","fontSize":"x-small","style":{"typography":{"textTransform":"uppercase","letterSpacing":"0.12em","fontWeight":"600"}}} -->
-		<p class="has-text-align-center has-primary-color has-text-color has-x-small-font-size" style="font-weight:600;letter-spacing:0.12em;text-transform:uppercase"><?php esc_html_e( 'Everything included', 'blocknext' ); ?></p>
+		<p class="has-text-align-center has-primary-color has-text-color has-x-small-font-size" style="font-weight:600;letter-spacing:0.12em;text-transform:uppercase"><?php esc_html_e( 'What you offer', 'blocknext' ); ?></p>
 		<!-- /wp:paragraph -->
 		<!-- wp:heading {"textAlign":"center","fontSize":"x-large"} -->
-		<h2 class="wp-block-heading has-text-align-center has-x-large-font-size"><?php esc_html_e( 'A design system, not a template', 'blocknext' ); ?></h2>
+		<h2 class="wp-block-heading has-text-align-center has-x-large-font-size"><?php esc_html_e( 'Three reasons to choose you', 'blocknext' ); ?></h2>
 		<!-- /wp:heading -->
 	</div>
 	<!-- /wp:group -->
@@ -33,10 +33,10 @@
 			<!-- wp:group {"style":{"spacing":{"padding":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|50","left":"var:preset|spacing|50","right":"var:preset|spacing|50"},"blockGap":"var:preset|spacing|30"},"border":{"radius":"var:custom|radius|large","color":"var:preset|color|outline","style":"solid","width":"1px"}},"layout":{"type":"constrained"}} -->
 			<div class="wp-block-group has-border-color" style="border-color:var(--wp--preset--color--outline);border-style:solid;border-width:1px;border-radius:var(--wp--custom--radius--large);padding-top:var(--wp--preset--spacing--50);padding-right:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--50);padding-left:var(--wp--preset--spacing--50)">
 				<!-- wp:heading {"level":3,"fontSize":"large"} -->
-				<h3 class="wp-block-heading has-large-font-size"><?php esc_html_e( 'Patterns for every section', 'blocknext' ); ?></h3>
+				<h3 class="wp-block-heading has-large-font-size"><?php esc_html_e( 'First benefit', 'blocknext' ); ?></h3>
 				<!-- /wp:heading -->
 				<!-- wp:paragraph {"fontSize":"small"} -->
-				<p class="has-small-font-size"><?php esc_html_e( 'Heroes, features, pricing and full page layouts. Insert one and edit the text — no code required.', 'blocknext' ); ?></p>
+				<p class="has-small-font-size"><?php esc_html_e( 'Describe the benefit in a sentence or two. Say what the visitor gains, not how it works.', 'blocknext' ); ?></p>
 				<!-- /wp:paragraph -->
 			</div>
 			<!-- /wp:group -->
@@ -48,10 +48,10 @@
 			<!-- wp:group {"style":{"spacing":{"padding":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|50","left":"var:preset|spacing|50","right":"var:preset|spacing|50"},"blockGap":"var:preset|spacing|30"},"border":{"radius":"var:custom|radius|large","color":"var:preset|color|outline","style":"solid","width":"1px"}},"layout":{"type":"constrained"}} -->
 			<div class="wp-block-group has-border-color" style="border-color:var(--wp--preset--color--outline);border-style:solid;border-width:1px;border-radius:var(--wp--custom--radius--large);padding-top:var(--wp--preset--spacing--50);padding-right:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--50);padding-left:var(--wp--preset--spacing--50)">
 				<!-- wp:heading {"level":3,"fontSize":"large"} -->
-				<h3 class="wp-block-heading has-large-font-size"><?php esc_html_e( 'Style variations', 'blocknext' ); ?></h3>
+				<h3 class="wp-block-heading has-large-font-size"><?php esc_html_e( 'Second benefit', 'blocknext' ); ?></h3>
 				<!-- /wp:heading -->
 				<!-- wp:paragraph {"fontSize":"small"} -->
-				<p class="has-small-font-size"><?php esc_html_e( 'Reskin the entire site in one click. Every pattern adapts because nothing is hard-coded.', 'blocknext' ); ?></p>
+				<p class="has-small-font-size"><?php esc_html_e( 'Replace this with a second benefit. Short, specific sentences are easier to read than long ones.', 'blocknext' ); ?></p>
 				<!-- /wp:paragraph -->
 			</div>
 			<!-- /wp:group -->
@@ -63,10 +63,10 @@
 			<!-- wp:group {"style":{"spacing":{"padding":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|50","left":"var:preset|spacing|50","right":"var:preset|spacing|50"},"blockGap":"var:preset|spacing|30"},"border":{"radius":"var:custom|radius|large","color":"var:preset|color|outline","style":"solid","width":"1px"}},"layout":{"type":"constrained"}} -->
 			<div class="wp-block-group has-border-color" style="border-color:var(--wp--preset--color--outline);border-style:solid;border-width:1px;border-radius:var(--wp--custom--radius--large);padding-top:var(--wp--preset--spacing--50);padding-right:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--50);padding-left:var(--wp--preset--spacing--50)">
 				<!-- wp:heading {"level":3,"fontSize":"large"} -->
-				<h3 class="wp-block-heading has-large-font-size"><?php esc_html_e( 'Fast by default', 'blocknext' ); ?></h3>
+				<h3 class="wp-block-heading has-large-font-size"><?php esc_html_e( 'Third benefit', 'blocknext' ); ?></h3>
 				<!-- /wp:heading -->
 				<!-- wp:paragraph {"fontSize":"small"} -->
-				<p class="has-small-font-size"><?php esc_html_e( 'No jQuery, no third-party font requests, and assets that load only when a block is on the page.', 'blocknext' ); ?></p>
+				<p class="has-small-font-size"><?php esc_html_e( 'Add a third benefit, or delete this card and let the other two take more space.', 'blocknext' ); ?></p>
 				<!-- /wp:paragraph -->
 			</div>
 			<!-- /wp:group -->

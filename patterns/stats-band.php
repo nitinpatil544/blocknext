@@ -18,40 +18,40 @@
 		<!-- wp:column -->
 		<div class="wp-block-column">
 			<!-- wp:heading {"textAlign":"center","level":3,"textColor":"base","fontSize":"xx-large","style":{"spacing":{"margin":{"bottom":"0"}}}} -->
-			<h3 class="wp-block-heading has-text-align-center has-base-color has-text-color has-xx-large-font-size" style="margin-bottom:0">6</h3>
+			<h3 class="wp-block-heading has-text-align-center has-base-color has-text-color has-xx-large-font-size" style="margin-bottom:0">00</h3>
 			<!-- /wp:heading -->
 			<!-- wp:paragraph {"align":"center","fontSize":"x-small","style":{"typography":{"textTransform":"uppercase","letterSpacing":"0.1em"}}} -->
-			<p class="has-text-align-center has-x-small-font-size" style="letter-spacing:0.1em;text-transform:uppercase"><?php esc_html_e( 'Patterns', 'blocknext' ); ?></p>
+			<p class="has-text-align-center has-x-small-font-size" style="letter-spacing:0.1em;text-transform:uppercase"><?php esc_html_e( 'Your first number', 'blocknext' ); ?></p>
 			<!-- /wp:paragraph -->
 		</div>
 		<!-- /wp:column -->
 		<!-- wp:column -->
 		<div class="wp-block-column">
 			<!-- wp:heading {"textAlign":"center","level":3,"textColor":"base","fontSize":"xx-large","style":{"spacing":{"margin":{"bottom":"0"}}}} -->
-			<h3 class="wp-block-heading has-text-align-center has-base-color has-text-color has-xx-large-font-size" style="margin-bottom:0">9</h3>
+			<h3 class="wp-block-heading has-text-align-center has-base-color has-text-color has-xx-large-font-size" style="margin-bottom:0">00</h3>
 			<!-- /wp:heading -->
 			<!-- wp:paragraph {"align":"center","fontSize":"x-small","style":{"typography":{"textTransform":"uppercase","letterSpacing":"0.1em"}}} -->
-			<p class="has-text-align-center has-x-small-font-size" style="letter-spacing:0.1em;text-transform:uppercase"><?php esc_html_e( 'Custom blocks', 'blocknext' ); ?></p>
+			<p class="has-text-align-center has-x-small-font-size" style="letter-spacing:0.1em;text-transform:uppercase"><?php esc_html_e( 'Your second number', 'blocknext' ); ?></p>
 			<!-- /wp:paragraph -->
 		</div>
 		<!-- /wp:column -->
 		<!-- wp:column -->
 		<div class="wp-block-column">
 			<!-- wp:heading {"textAlign":"center","level":3,"textColor":"base","fontSize":"xx-large","style":{"spacing":{"margin":{"bottom":"0"}}}} -->
-			<h3 class="wp-block-heading has-text-align-center has-base-color has-text-color has-xx-large-font-size" style="margin-bottom:0">4</h3>
+			<h3 class="wp-block-heading has-text-align-center has-base-color has-text-color has-xx-large-font-size" style="margin-bottom:0">00</h3>
 			<!-- /wp:heading -->
 			<!-- wp:paragraph {"align":"center","fontSize":"x-small","style":{"typography":{"textTransform":"uppercase","letterSpacing":"0.1em"}}} -->
-			<p class="has-text-align-center has-x-small-font-size" style="letter-spacing:0.1em;text-transform:uppercase"><?php esc_html_e( 'Style variations', 'blocknext' ); ?></p>
+			<p class="has-text-align-center has-x-small-font-size" style="letter-spacing:0.1em;text-transform:uppercase"><?php esc_html_e( 'Your third number', 'blocknext' ); ?></p>
 			<!-- /wp:paragraph -->
 		</div>
 		<!-- /wp:column -->
 		<!-- wp:column -->
 		<div class="wp-block-column">
 			<!-- wp:heading {"textAlign":"center","level":3,"textColor":"base","fontSize":"xx-large","style":{"spacing":{"margin":{"bottom":"0"}}}} -->
-			<h3 class="wp-block-heading has-text-align-center has-base-color has-text-color has-xx-large-font-size" style="margin-bottom:0">100%</h3>
+			<h3 class="wp-block-heading has-text-align-center has-base-color has-text-color has-xx-large-font-size" style="margin-bottom:0">00%</h3>
 			<!-- /wp:heading -->
 			<!-- wp:paragraph {"align":"center","fontSize":"x-small","style":{"typography":{"textTransform":"uppercase","letterSpacing":"0.1em"}}} -->
-			<p class="has-text-align-center has-x-small-font-size" style="letter-spacing:0.1em;text-transform:uppercase"><?php esc_html_e( 'GPL licensed', 'blocknext' ); ?></p>
+			<p class="has-text-align-center has-x-small-font-size" style="letter-spacing:0.1em;text-transform:uppercase"><?php esc_html_e( 'Your fourth number', 'blocknext' ); ?></p>
 			<!-- /wp:paragraph -->
 		</div>
 		<!-- /wp:column -->

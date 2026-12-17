@@ -18,15 +18,15 @@
 		<!-- wp:column {"verticalAlignment":"center","width":"52%"} -->
 		<div class="wp-block-column is-vertically-aligned-center" style="flex-basis:52%">
 			<!-- wp:paragraph {"textColor":"primary","fontSize":"x-small","style":{"typography":{"textTransform":"uppercase","letterSpacing":"0.12em","fontWeight":"600"}}} -->
-			<p class="has-primary-color has-text-color has-x-small-font-size" style="font-weight:600;letter-spacing:0.12em;text-transform:uppercase"><?php esc_html_e( 'Full Site Editing block theme', 'blocknext' ); ?></p>
+			<p class="has-primary-color has-text-color has-x-small-font-size" style="font-weight:600;letter-spacing:0.12em;text-transform:uppercase"><?php esc_html_e( 'A short label for your page', 'blocknext' ); ?></p>
 			<!-- /wp:paragraph -->
 
 			<!-- wp:heading {"level":2,"fontSize":"display"} -->
-			<h2 class="wp-block-heading has-display-font-size"><?php esc_html_e( 'Build anything with one theme.', 'blocknext' ); ?></h2>
+			<h2 class="wp-block-heading has-display-font-size"><?php esc_html_e( 'Say what you do in one clear line', 'blocknext' ); ?></h2>
 			<!-- /wp:heading -->
 
 			<!-- wp:paragraph {"fontSize":"large"} -->
-			<p class="has-large-font-size"><?php esc_html_e( 'A complete design system in theme.json, fluid typography, multiple style variations, and swappable header and footer parts. Edit every pixel in the Site Editor.', 'blocknext' ); ?></p>
+			<p class="has-large-font-size"><?php esc_html_e( 'Support the headline with one or two sentences about who it is for and what they get. Keep it short enough to read at a glance.', 'blocknext' ); ?></p>
 			<!-- /wp:paragraph -->
 
 			<!-- wp:buttons {"style":{"spacing":{"margin":{"top":"var:preset|spacing|40"}}}} -->
@@ -35,7 +35,7 @@
 				<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="#"><?php esc_html_e( 'Get started', 'blocknext' ); ?></a></div>
 				<!-- /wp:button -->
 				<!-- wp:button {"className":"is-style-outline"} -->
-				<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="#"><?php esc_html_e( 'View the demo', 'blocknext' ); ?></a></div>
+				<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="#"><?php esc_html_e( 'Learn more', 'blocknext' ); ?></a></div>
 				<!-- /wp:button -->
 			</div>
 			<!-- /wp:buttons -->

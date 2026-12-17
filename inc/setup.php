@@ -85,23 +85,3 @@ function blocknext_setup() {
 	 */
 }
 add_action( 'after_setup_theme', 'blocknext_setup' );
-
-/**
- * Register the block template part areas used by the theme.
- *
- * @since 1.0.0
- * @param array $areas Existing template part areas.
- * @return array
- */
-function blocknext_template_part_areas( array $areas ) {
-	$areas[] = array(
-		'area'        => 'sidebar',
-		'area_tag'    => 'aside',
-		'label'       => __( 'Sidebar', 'blocknext' ),
-		'description' => __( 'Complementary content shown alongside the main column.', 'blocknext' ),
-		'icon'        => 'sidebar',
-	);
-
-	return $areas;
-}
-add_filter( 'default_wp_template_part_areas', 'blocknext_template_part_areas' );

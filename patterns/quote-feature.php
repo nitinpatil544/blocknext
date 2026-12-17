@@ -16,9 +16,9 @@
 	<!-- wp:quote {"className":"is-style-blocknext-editorial"} -->
 	<blockquote class="wp-block-quote is-style-blocknext-editorial">
 		<!-- wp:paragraph -->
-		<p><?php esc_html_e( 'We rebuilt the whole site in a weekend and the client picked a different colour scheme on the Monday. Nothing broke, because nothing was hardcoded.', 'blocknext' ); ?></p>
+		<p><?php esc_html_e( 'Replace this with one strong quote. Pick the line that would make a new visitor trust you faster.', 'blocknext' ); ?></p>
 		<!-- /wp:paragraph -->
-		<cite><?php esc_html_e( 'Marcus Reed, agency owner', 'blocknext' ); ?></cite>
+		<cite><?php esc_html_e( 'Name, role or company', 'blocknext' ); ?></cite>
 	</blockquote>
 	<!-- /wp:quote -->
 </div>

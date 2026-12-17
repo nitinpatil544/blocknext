@@ -11,16 +11,16 @@
  */
 
 $blocknext_team = array(
-	array( __( 'Priya Sharma', 'blocknext' ), __( 'Founder', 'blocknext' ) ),
-	array( __( 'Marcus Reed', 'blocknext' ), __( 'Lead developer', 'blocknext' ) ),
-	array( __( 'Elena Kovac', 'blocknext' ), __( 'Designer', 'blocknext' ) ),
-	array( __( 'Tomas Lind', 'blocknext' ), __( 'Support', 'blocknext' ) ),
+	array( __( 'Team member name', 'blocknext' ), __( 'Job title', 'blocknext' ) ),
+	array( __( 'Team member name', 'blocknext' ), __( 'Job title', 'blocknext' ) ),
+	array( __( 'Team member name', 'blocknext' ), __( 'Job title', 'blocknext' ) ),
+	array( __( 'Team member name', 'blocknext' ), __( 'Job title', 'blocknext' ) ),
 );
 ?>
 <!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|70"}}},"layout":{"type":"constrained"}} -->
 <div class="wp-block-group alignfull" style="padding-top:var(--wp--preset--spacing--70);padding-bottom:var(--wp--preset--spacing--70)">
 	<!-- wp:heading {"textAlign":"center","fontSize":"x-large","style":{"spacing":{"margin":{"bottom":"var:preset|spacing|60"}}}} -->
-	<h2 class="wp-block-heading has-text-align-center has-x-large-font-size" style="margin-bottom:var(--wp--preset--spacing--60)"><?php esc_html_e( 'The people behind it', 'blocknext' ); ?></h2>
+	<h2 class="wp-block-heading has-text-align-center has-x-large-font-size" style="margin-bottom:var(--wp--preset--spacing--60)"><?php esc_html_e( 'Meet the team', 'blocknext' ); ?></h2>
 	<!-- /wp:heading -->
 
 	<!-- wp:columns {"align":"wide","style":{"spacing":{"blockGap":{"top":"var:preset|spacing|40","left":"var:preset|spacing|40"}}}} -->

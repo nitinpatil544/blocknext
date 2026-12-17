@@ -1,13 +1,13 @@
 # BlockNext
 
-A modern WordPress Full Site Editing (FSE) block theme for content, commerce and community.
+A modern WordPress Full Site Editing (FSE) block theme for content and commerce.
 
 BlockNext ships a complete design system in `theme.json` — every colour, font size, spacing step and radius is a preset. Templates and patterns reference those presets and never raw values, which is what allows the style variations to restyle the whole theme without redesigning anything.
 
 - **Requires WordPress:** 6.7 or later
 - **Requires PHP:** 7.4 or later
-- **Tested up to:** WordPress 6.8
-- **Version:** 1.0.0
+- **Tested up to:** WordPress 7.2
+- **Version:** 1.0.1
 - **Licence:** GPL-2.0-or-later
 
 ## Installation
@@ -33,7 +33,7 @@ Download a release ZIP and install it through Appearance → Themes → Add New 
 
 | Folder | Contents |
 | --- | --- |
-| `templates/` | Block templates — front page, index, single, archive, search, 404, and page variants |
+| `templates/` | Block templates — home, index, single, archive, search, 404, and page variants |
 | `parts/` | Header and footer template parts |
 | `patterns/` | Block patterns, registered under the `blocknext/` namespace |
 | `styles/` | Style variations: seven hue swaps (Slate, Fern, Lagoon, Iris, Orchid, Ruby, Ember) and four full styles (Midnight, Neon, Press, Sand) |
@@ -42,10 +42,6 @@ Download a release ZIP and install it through Appearance → Themes → Add New 
 | `languages/` | Translation files |
 
 `theme.json` holds the design system. `style.css` holds only what the block system cannot express: focus visibility, reduced-motion safety and the skip link.
-
-## Companion plugin
-
-Custom blocks live in **BlockNext Toolkit**, a separate plugin. The theme is fully functional without it and degrades gracefully when it is inactive — it is never a requirement.
 
 ## Development notes
 

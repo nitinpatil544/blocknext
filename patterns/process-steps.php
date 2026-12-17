@@ -11,15 +11,15 @@
  */
 
 $blocknext_steps = array(
-	array( '01', __( 'Choose a style', 'blocknext' ), __( 'Pick a variation and the whole site follows it. Nothing is hardcoded, so you can change your mind later.', 'blocknext' ) ),
-	array( '02', __( 'Build with patterns', 'blocknext' ), __( 'Drop in a hero, a pricing table, a team grid. Edit the text and the layout holds.', 'blocknext' ) ),
-	array( '03', __( 'Publish and adjust', 'blocknext' ), __( 'Change spacing, colour and type in the Site Editor. No code, no child theme.', 'blocknext' ) ),
+	array( '01', __( 'First step', 'blocknext' ), __( 'Describe what happens first, and what you need from the visitor.', 'blocknext' ) ),
+	array( '02', __( 'Second step', 'blocknext' ), __( 'Explain the middle of the process in a sentence or two.', 'blocknext' ) ),
+	array( '03', __( 'Final step', 'blocknext' ), __( 'Say what the visitor gets at the end.', 'blocknext' ) ),
 );
 ?>
 <!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|70"}}},"layout":{"type":"constrained"}} -->
 <div class="wp-block-group alignfull" style="padding-top:var(--wp--preset--spacing--70);padding-bottom:var(--wp--preset--spacing--70)">
 	<!-- wp:heading {"textAlign":"center","fontSize":"x-large","style":{"spacing":{"margin":{"bottom":"var:preset|spacing|60"}}}} -->
-	<h2 class="wp-block-heading has-text-align-center has-x-large-font-size" style="margin-bottom:var(--wp--preset--spacing--60)"><?php esc_html_e( 'How it works', 'blocknext' ); ?></h2>
+	<h2 class="wp-block-heading has-text-align-center has-x-large-font-size" style="margin-bottom:var(--wp--preset--spacing--60)"><?php esc_html_e( 'How we work', 'blocknext' ); ?></h2>
 	<!-- /wp:heading -->
 
 	<!-- wp:columns {"align":"wide","style":{"spacing":{"blockGap":{"top":"var:preset|spacing|50","left":"var:preset|spacing|50"}}}} -->

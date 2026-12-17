@@ -4,7 +4,7 @@ Contributors: nitinp544
 Requires at least: 6.7
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.1
+Stable tag: 1.0.2
 License: GNU General Public License v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Tags: full-site-editing, block-patterns, style-variations, blog, e-commerce, portfolio, one-column, wide-blocks, custom-colors, custom-logo, custom-menu, editor-style, featured-images, rtl-language-support, translation-ready, threaded-comments
@@ -97,6 +97,10 @@ Only the Latin subset is bundled, to keep the download small. Sites written in
 other scripts fall back to the system font stack declared in theme.json.
 
 == Changelog ==
+
+= 1.0.2 =
+* Added bbPress support: forum lists, topics, replies, forms, notices and pagination use the theme's design presets.
+* bbPress styles load only when bbPress is active.
 
 = 1.0.1 =
 * Footer and home page now show the site's own tagline and title instead of fixed text.

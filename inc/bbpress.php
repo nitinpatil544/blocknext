@@ -8,7 +8,7 @@
  * exactly as before without it.
  *
  * @package BlockNext
- * @since   1.0.1
+ * @since   1.0.2
  */
 
 defined( 'ABSPATH' ) || exit;
@@ -16,7 +16,7 @@ defined( 'ABSPATH' ) || exit;
 /**
  * Whether bbPress is active.
  *
- * @since 1.0.1
+ * @since 1.0.2
  * @return bool
  */
 function blocknext_bbpress_is_active() {
@@ -32,7 +32,7 @@ function blocknext_bbpress_is_active() {
  * [bbp-login]). Widgets in a sidebar can be covered with the
  * blocknext_bbpress_load_styles filter.
  *
- * @since 1.0.1
+ * @since 1.0.2
  * @return bool
  */
 function blocknext_bbpress_should_load_styles() {
@@ -54,7 +54,7 @@ function blocknext_bbpress_should_load_styles() {
 	/**
 	 * Filters whether the BlockNext bbPress stylesheet loads on this request.
 	 *
-	 * @since 1.0.1
+	 * @since 1.0.2
 	 *
 	 * @param bool $load True to load the stylesheet.
 	 */
@@ -67,7 +67,7 @@ function blocknext_bbpress_should_load_styles() {
  * It depends on the bbPress stylesheet when that is registered, so the
  * theme's rules always come after it and can refine it without !important.
  *
- * @since 1.0.1
+ * @since 1.0.2
  * @return void
  */
 function blocknext_bbpress_enqueue_styles() {
